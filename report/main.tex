@@ -1,0 +1,197 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,graphicx}
+\usepackage[letterpaper,margin=1in,headheight=14pt,headsep=14pt,footskip=30pt]{geometry}
+\usepackage{fancyhdr}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage[hidelinks]{hyperref}
+\input{assets/project.tex}
+\input{assets/numbers.tex}
+\input{assets/scores.tex}
+\input{assets/triplets.tex}
+\hypersetup{pdftitle={Forecasting Next-Day Implied Volatility},pdfauthor={Xuanrui Zhang, Shiyu Kang, Davis Scheskie, David Kim}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{STAT 4052 \textbar{} Fall 2026}
+\fancyhead[R]{Neighboring strikes and implied volatility}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 0.5pt minus 0.5pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{8pt}
+\captionsetup{skip=4pt}
+\newcommand{\term}[1]{\textbf{#1.}\ }
+\newcommand{\iv}{\mathrm{IV}}
+\urlstyle{same}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Forecasting Next-Day Implied Volatility\par}
+\vspace{3pt}
+{\large Do neighboring strikes improve forecasts for S\&P 500 index options?\par}
+\vspace{11pt}
+{\large\bfseries \projectauthors\par}
+\vspace{8pt}
+{\large STAT 4052 final project \enspace $\bullet$ \enspace December 8, 2026\par}
+\end{center}
+\vspace{4pt}
+
+\term{Abstract} We compared forecasts that use an option's own closing quote with forecasts that also use the strikes immediately above and below it. On 84,362 contract-days across 42 held-out sessions, carrying today's implied volatility forward had the lowest mean daily absolute error (\persistMAE{} volatility points). The own-contract random forest led the fitted models (\forestMAE). Neighboring quotes barely changed ridge regression's error, increased the additive model's error, and gave the forest no clear gain.
+
+\section{Introduction}
+At the close, three S\&P 500 call options expiring on the same date may quote different prices because they have different strikes. Implied volatility (IV) puts those quotes on a common scale. It is the volatility that makes an option-pricing model match the observed price, here the midpoint of the closing bid and ask \cite{data}. One IV point is a move from, for example, 24\% to 25\%.
+
+Suppose the middle contract quotes 24.2\% IV and the two nearby strikes imply 24.0\% at its strike. The gap suggests a downward correction. Overnight news, however, could move all three quotes upward together. We ask whether adding the two nearby quotes improves a forecast of the middle contract's signed IV change by the next close. If so, collecting and aligning neighboring contracts would be worthwhile even when today's own quote is already available.
+
+We study end-of-day SPXW index options from July through December 2022. For each contract we observe its IV, option type, strike relative to the forward, time to expiration, and bid--ask spread. The neighboring quotes supply three more predictors describing the local level, slope, and spacing of strikes. We fit each regression twice to estimate what those three predictors add. Ridge gives a linear adjustment, the additive model allows curved effects, and the random forest allows effects to interact.
+
+\section{Methods}
+\subsection{Which closing quotes enter the study?}
+HistoricalData.net supplied the 2022 second-half options sample \cite{data}. We used the first author's existing procedure for cleaning European, PM-settled SPXW quotes \cite{upstream}. It retained out-of-the-money options with 21--365 days to expiration and strikes between 80\% and 120\% of the same-date forward. The forward was estimated from matched call and put midquotes using put--call parity. Thus even the own-contract specification uses a market-derived reference for moneyness. The median own-contract IV in the development data was 24.87\%, with an interquartile range of 21.08\% to 28.74\%.
+
+\clearpage
+The cleaner required a bid of at least 0.50 index points, an ask at least as high as the bid, a spread no larger than 25\% of the midpoint, and either positive trading volume or open interest of at least ten. It discarded duplicated contract terms and required at least 12 eligible quotes per expiration. These filters reduce the influence of crossed, very wide, or sparsely supported quotes. They yielded 303,205 quotes on 127 sessions. Of 264,989 observations for which the same contract also appeared at the next market close, 4,856 lacked a lower or upper eligible strike that day. All 260,133 remaining pairs had complete predictors and outcomes. We did not impute prices or bridge gaps in a contract's trading history.
+
+\subsection{Response and information available at the close}
+Write $v_t$ for the central contract's IV in percentage points. For strike $K$ between the closest lower and upper strikes $K_-$ and $K_+$ of the same type and expiration, the interpolated IV at today's close is
+\[
+ w=\frac{K-K_-}{K_+-K_-},\qquad N_t=(1-w)v_{-,t}+wv_{+,t},\qquad y_t=v_{t+1}-v_t .
+\]
+We selected both neighbors from the origin date, whether or not they subsequently appeared. The next close enters only when constructing the response. Among the development responses, 91,776 were negative, 21 zero, and 83,974 positive. We kept the signed change in IV points. The ordinary Box--Cox power transformation requires a strictly positive response \cite{boxcox}.
+
+\begin{table}[h!]\centering
+\caption{Inputs measured at the forecast origin. $S_t$ is the index close and $F_t$ is the estimated forward for the contract's expiration.}\label{tab:variables}
+\small\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}l l@{}}
+\toprule
+Set & Predictor & Definition or scale\\
+\midrule
+Own & Current IV, option type & $v_t$ in IV points, put indicator (call $=0$)\\
+& Log moneyness, time to expiry & $\log(K/F_t)$, calendar days to expiry$/365$\\
+& Relative spread & $(\mathrm{ask}-\mathrm{bid})/\mathrm{midpoint}$\\
+Neighbor & Interpolation correction & $N_t-v_t$ in IV points\\
+& Bracket width $b_t$ & $(K_+-K_-)/S_t$\\
+& Neighbor slope & $(v_{+,t}-v_{-,t})/(100b_t)$ in IV points per 1\% of spot\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Forecast rules and chronological validation}
+\term{Benchmarks} Persistence predicts $y_t=0$. Interpolation predicts $y_t=N_t-v_t$, moving the central forecast all the way to today's neighbor line. Both have fixed rules.
+
+\term{Ridge regression} With standardized inputs $z_i$, we minimize mean squared residual error plus $\lambda\sum_j\beta_j^2$, leaving the intercept unpenalized \cite{ridge}. A coefficient measures the change in predicted IV points associated with a one-standard-deviation increase in that input, holding the others fixed. We computed means and standard deviations within each training fold and tried $\lambda\in\{0.001,0.1,1,10,100\}$.
+
+\term{Generalized additive model (GAM)} We fit a linear put indicator and a penalized cubic regression spline for each continuous input \cite{wood}. Each spline can curve while the effects of the other predictors stay fixed. We compared basis dimensions $k=5$ and $9$ and chose smoothness within each fit by fast restricted maximum likelihood.
+
+\clearpage
+\term{Random forest} We averaged 100 regression trees grown on 20\% subsamples drawn without replacement \cite{ranger}. Each split considered two randomly chosen predictors, with minimum node size 20. We tested maximum depths 6 and 12. A tree can, for example, let the effect of the spread depend on maturity. This nonparametric model allows interactions without specifying their form.
+
+\term{Split and loss} We split by the \emph{target date}. July--October supplied 175,771 pairs across 84 dates. Three expanding windows trained through July, August, and September and validated on the next month in turn (65 validation dates in total). Each method and input set selected its setting by the lowest mean daily absolute error. We refit on all development dates and kept the eight rules fixed for November--December, which contained 84,362 pairs on 42 new dates. For $n_d$ contracts on date $d$, our score is
+\[
+  \mathrm{MAE}=\frac{1}{D}\sum_{d=1}^D\frac{1}{n_d}
+                 \sum_{i=1}^{n_d}\left|y_{id}-\widehat y_{id}\right|.
+\]
+A day with many quotes therefore has the same weight as a day with few. To compare two forecasts we paired errors by date and resampled the daily differences in circular blocks of five consecutive sessions (10,000 replicates) \cite{blocks}. The 95\% percentile intervals reflect date-to-date variation conditional on the fitted rules.
+
+\section{Results}
+\subsection{Forecasts on the same held-out contracts}
+\begin{table}[h!]\centering
+\caption{Mean daily absolute error in IV points. Validation uses August--October target dates and test uses November--December. Bold marks the lowest error in each column.}\label{tab:scores}
+\small\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Method & Inputs & Selected setting & Validation & Test\\
+\midrule
+\scorerows
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Before November, ridge with neighbors had the lowest validation error among fitted models. On the test dates, the own-contract forest had the lowest error among fitted models (\forestMAE). Its observed gain over the validation-leading ridge was \(\forestVsRidge\) points, with a paired interval of \(\forestVsRidgeCI\). This comparison is descriptive because we identified the forest as the leader after observing the test ranking.
+
+Persistence had the lowest test MAE overall (\persistMAE), followed by interpolation (\interpMAE). The gain from replacing persistence with the own-contract forest was \(\forestVsPersist\) points, with interval \(\forestVsPersistCI\). The difference is small relative to the uncertainty across dates. A ranking based on the number of contracts alone would conceal how much the methods' relative performance varied from one close to the next.
+
+\clearpage
+\subsection{What did the two neighboring quotes add?}
+Figure~\ref{fig:gain} compares each model with its own augmented fit. Ridge gained \(\ridgeGain\) points on average (95\% interval \(\ridgeGainCI\)), with smaller error on \ridgeGainWins{} of 42 dates. The GAM's gain was \(\gamGain\), with interval \(\gamGainCI\). Adding the three predictors raised its error on 30 dates. The forest gained on \forestGainWins{} dates, yet its average gain was \(\forestGain\), with interval \(\forestGainCI\). A modest win on many sessions can be outweighed by a larger loss on a few.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=.94\linewidth]{assets/neighbor-gains.pdf}
+\caption{Mean within-model gain on the 42 test dates. Positive values favor adding neighbors. Bars are paired 95\% block-bootstrap intervals.}\label{fig:gain}
+\end{figure}
+
+\term{Ridge and GAM} Both ridge fits selected $\lambda=10$ (Figure~\ref{fig:curves}a). A one-standard-deviation larger interpolation correction (0.0201 IV points) shifted the augmented ridge forecast by only \(\ridgeCorrection\) points. The neighboring-strike slope had a coefficient of \(\ridgeSlope\) points per standard deviation. Shrinkage therefore left little room for the neighbors to change a prediction. The augmented GAM made a larger adjustment. At the development 5th and 95th percentiles of the correction, its centered contributions were \(\gamLow\) and \(\gamHigh\) points (Figure~\ref{fig:curves}b). That fitted relationship did not carry over to lower test error.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=\linewidth]{assets/fitted-curves.pdf}
+\caption{Ridge validation error across the five penalties (left) and the augmented GAM's centered contribution from the interpolation correction (right). Gray shading is an approximate pointwise 95\% interval from the fitted GAM covariance.}\label{fig:curves}
+\end{figure}
+
+\term{Random forest} Permuting time to expiry among out-of-bag development observations produced the largest increase in the own-only forest's squared error (\forestExpiry{} squared IV points). In the augmented forest, bracket width ranked first (\forestWidth), while the interpolation correction contributed only \forestCorrection{} by this measure (Figure~\ref{fig:forest}). A model can use a variable heavily on development dates and still gain little on future dates. Correlated predictors can also share importance.
+
+\clearpage
+\begin{figure}[h!]\centering
+\includegraphics[width=.95\linewidth]{assets/forest-importance.pdf}
+\caption{Permutation importance for the two forests. A larger increase in out-of-bag mean squared error indicates greater reliance on that variable. The last three variables enter only the augmented fit.}\label{fig:forest}
+\end{figure}
+
+\section{Discussion}
+For a next-close forecast in this sample, we would carry today's own IV forward. It took one quote and had the smallest test error. If a fitted forecast is required, the own-contract forest gave the smallest observed MAE among the six fits. Its paired comparison with persistence leaves uncertainty even about the direction of the difference. Ridge is easier to interpret when the question is how far, and in which direction, one additional input moves a forecast. The forest's importance scores have no corresponding sign.
+
+The scale of the problem helps explain the ranking. On development dates the median absolute gap from the neighboring line was 0.0040 IV points, while the median absolute next-day move was 0.3235 points. Even a well-estimated correction to that small gap can leave most of the overnight move unexplained. An exploratory calculation using the same three contracts on consecutive dates found that neighboring quotes helped forecast the \emph{gap} itself. The improvement did not extend to the entire contract's IV (Appendix~\ref{app:followup}).
+
+The evaluation spans a single six-month sample of one index, with only 42 held-out target dates. Contracts on the same day share market news. The data contain standing closing quotes without intraday timestamps, so neighboring quotes may reflect different last update times. Primary scores also condition on the central contract passing the next day's cleaning rules. Recovering quotes for contracts that dropped out increased both benchmark errors and preserved their ranking. A later, untouched period would allow us to test whether gap shrinkage continues to help and whether this performance changes across market conditions.
+
+\clearpage
+\begin{thebibliography}{9}\small
+\bibitem{data} HistoricalData.net. \emph{Historical US options data, end-of-day chains}. July--December 2022 sample. \href{https://historicaldata.net/samples.html}{Sample archive} and \href{https://historicaldata.net/options.html}{field definitions}.
+\bibitem{upstream} X. Zhang (2026). \emph{First-passage modeling and barrier option valuation}. \href{https://github.com/zhan9719-byte/first-passage-barrier-options}{Project and cleaning provenance}.
+\bibitem{boxcox} G. E. P. Box and D. R. Cox (1964). An analysis of transformations. \emph{Journal of the Royal Statistical Society, Series B}, 26, 211--243. \href{https://doi.org/10.1111/j.2517-6161.1964.tb00553.x}{doi:10.1111/j.2517-6161.1964.tb00553.x}.
+\bibitem{ridge} A. E. Hoerl and R. W. Kennard (1970). Ridge regression: Biased estimation for nonorthogonal problems. \emph{Technometrics}, 12, 55--67. \href{https://doi.org/10.1080/00401706.1970.10488634}{doi:10.1080/00401706.1970.10488634}.
+\bibitem{wood} S. N. Wood (2017). \emph{Generalized Additive Models: An Introduction with R}, 2nd ed. Chapman \& Hall/CRC. \href{https://doi.org/10.1201/9781315370279}{doi:10.1201/9781315370279}.
+\bibitem{ranger} M. N. Wright and A. Ziegler (2017). ranger: A fast implementation of random forests for high dimensional data in C++ and R. \emph{Journal of Statistical Software}, 77(1), 1--17. \href{https://doi.org/10.18637/jss.v077.i01}{doi:10.18637/jss.v077.i01}.
+\bibitem{blocks} D. N. Politis and J. P. Romano (1992). A circular block-resampling procedure for stationary data. In R. LePage and L. Billard (eds.), \emph{Exploring the Limits of Bootstrap}, 263--270. Wiley.
+\bibitem{chatgpt} OpenAI. \emph{ChatGPT}. \url{https://chatgpt.com/}.
+\bibitem{codex} OpenAI. \emph{Codex}. \url{https://openai.com/codex/}.
+\end{thebibliography}
+
+\appendix
+\makeatletter
+\renewcommand{\@seccntformat}[1]{Appendix~\csname the#1\endcsname.\quad}
+\makeatother
+\section{Reproducibility and AI use}\label{app:code}
+\term{Code} The public repository is \expandafter\url\expandafter{\projecturl}. The root \texttt{run.R} runs the analysis. In \texttt{R/}, scripts 01--03 construct the cohort, tune and fit the models, and compute the test comparisons. Scripts 05--08 run the follow-up analyses. Scripts 09--10 produce model diagnostics and numerical tables. Script 04 builds the report last. The \texttt{results/} directory contains the aggregate tables and daily errors. The paper source is \texttt{report/main.tex}.
+
+\term{Data and reproduction} The repository README gives the dependency versions and run commands. The scripts in \texttt{tools/upstream/} obtain the vendor's sample and reconstruct the checked input locally. To inspect the results without refitting, open \texttt{results/test\_ranking.csv} and \texttt{results/neighbor\_contrasts.csv}.
+
+\term{AI use} We used OpenAI ChatGPT \cite{chatgpt} to refine the forecast question, data choice, chronological split, and follow-up analysis. We used OpenAI Codex \cite{codex} to help write and execute the R analysis, check numerical outputs, prepare figures, and draft and revise the report.
+
+\clearpage
+\section{Exploratory checks on the same test period}\label{app:followup}
+\term{A local gap and a common move} After examining the primary rankings, we asked whether neighboring strikes help forecast the central contract's position relative to the local line. We held the same two neighboring contracts and their original interpolation weights fixed at both closes. This left 167,665 development triplets and 79,706 November--December triplets. With $g_t=v_t-N_t$,
+\[
+       v_{t+1}-v_t=(N_{t+1}-N_t)+(g_{t+1}-g_t).
+\]
+The first term tracks the movement of the two neighbors and the second tracks the center relative to them. In the evaluation sample the center and the neighboring line each moved about 0.465 IV points in daily mean absolute terms, while the gap changed by only 0.01145 points. Tomorrow's neighboring quotes define the outcome of this check. All predictions still use only today's quotes.
+
+\term{How much of the gap persists?} We forecast $g_{t+1}$ as $\rho g_t$. Setting $\rho=1$ carries the gap forward, while $\rho=0$ closes it. We also chose $\rho\in[0,1]$ to minimize the development mean daily absolute error, once for the full sample and once in each of three spread bands. Adding the predicted gap to today's $N_t$ gives the corresponding whole-contract IV forecast. The pooled estimate retained 16.0\% of today's gap. The narrow, middle, and wide spread bands retained 4.3\%, 8.7\%, and 28.6\%, respectively, with cutoffs of 0.876\% and 1.575\% of the quote midpoint.
+
+\begin{table}[h!]\centering
+\caption{Exploratory MAE in IV points on the same 79,706 triplets and 42 evaluation dates.}\label{tab:trip}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{.89\linewidth}{@{}l@{\extracolsep{\fill}}rr@{}}
+\toprule
+Rule & Next local gap & Next whole-contract IV\\
+\midrule
+\tripletrows
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Spread-specific retention reduced gap MAE by 0.001858 points (16.23\%) relative to carrying the gap forward. Its paired 95\% interval was $[0.001528,0.002231]$, and it improved on all 42 dates. Most of this reduction was available simply by closing the gap. For the whole contract, the gain versus persistence was $-0.000419$ points, with interval $[-0.000906,0.000035]$. More generally, a forecast constrained to lie between $v_t$ and $N_t$ can improve absolute error over $v_t$ by at most $|N_t-v_t|$ per observation, by the triangle inequality. On the full test cohort that ceiling averaged 0.00969 points, about 2.08\% of persistence MAE.
+
+\term{Spread and the main model comparison} We also applied the development spread cutoffs to all 84,362 primary test pairs. Adding neighbors changed the GAM forecast by 0.0190 IV points on average in the narrow band and by 0.0496 in the wide band. Larger revisions did not translate into a systematic advantage in wide spreads. For all three fitted methods, the paired interval for wide-minus-narrow gain included zero on the 41 dates represented in both bands.
+
+\term{Next-day quote eligibility} The primary analysis required a clean quote at both closes. We held today's bracket fixed and searched the original next-day files for positive IV, a vendor IV flag of 0 or 1, a positive bid, and an ask at least as high as the bid. This recovered 10,919 of the 95,281 bracketed test origins beyond the original 84,362. Persistence MAE on the recovered rows was 0.59260. On all 95,281 origins it was 0.48368, versus 0.48438 for interpolation. This sensitivity check rescored the two benchmarks only. These follow-ups reuse dates examined during the primary comparison.
+\end{document}
