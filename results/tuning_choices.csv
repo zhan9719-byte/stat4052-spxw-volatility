@@ -1,0 +1,7 @@
+"method","features","parameter","value","mae"
+"Ridge","Own","lambda",10,0.446537898067397
+"Ridge","Neighbors","lambda",10,0.446429746481069
+"GAM","Own","basis dimension",5,0.454142981474818
+"GAM","Neighbors","basis dimension",5,0.453811463337898
+"Random forest","Own","maximum depth",6,0.450841705820619
+"Random forest","Neighbors","maximum depth",6,0.446753020278942

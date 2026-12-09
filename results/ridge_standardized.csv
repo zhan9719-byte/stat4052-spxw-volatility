@@ -1,0 +1,9 @@
+"variable","label","own","neighbors"
+"iv_pp","Own IV",-0.000366952812280774,-0.000455566195256063
+"is_put","Put indicator",0.0017236161483339,0.00163914319080187
+"log_moneyness","Log moneyness",-0.00188660905495162,-0.00177465267512653
+"T","Time to expiry",-0.0011498449253717,-0.00112271921738557
+"rel_spread","Relative spread",0.00170709048642502,0.00174922710070705
+"interp_gap","Interpolation correction",,0.00130287790397636
+"neighbor_slope","Neighbor slope",,-0.00199993355560731
+"bracket_width","Bracket width",,0.000984970265003526

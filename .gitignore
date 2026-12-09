@@ -1,0 +1,12 @@
+# Licensed local inputs, derived contract-level records, original coursework
+/data/
+/assignment/
+/build/
+*.rds
+*.RData
+*.Rhistory
+*.zip
+.DS_Store
+.Rproj.user/
+__pycache__/
+*.py[cod]

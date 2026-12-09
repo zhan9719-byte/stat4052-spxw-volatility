@@ -1,0 +1,9 @@
+"method","features","mean_daily_mae","dates","contracts_date_pairs","rank"
+"Persistence","Benchmark",0.465533096354109,42,84362,1
+"Interpolation","Benchmark",0.466084342974737,42,84362,2
+"Random forest","Own",0.466702541319065,42,84362,3
+"Random forest","Neighbors",0.467903124180643,42,84362,4
+"Ridge","Neighbors",0.46935175079721,42,84362,5
+"Ridge","Own",0.469471525317441,42,84362,6
+"GAM","Own",0.477374015266178,42,84362,7
+"GAM","Neighbors",0.483596299528813,42,84362,8

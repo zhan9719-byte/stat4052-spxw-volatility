@@ -1,0 +1,45 @@
+@page {size:Letter; margin:0;}
+* {box-sizing:border-box;}
+body {margin:0; color:#1d2226; background:white; font:11.1pt/1.42 Georgia,"Liberation Serif","Times New Roman",serif;}
+.page {position:relative; width:8.5in; min-height:11in; padding:.46in .78in .66in; break-after:page;}
+.page:last-of-type {break-after:auto;}
+header,footer {display:flex; justify-content:space-between; align-items:baseline; font:8.25pt/1.1 Arial,"Liberation Sans",sans-serif; letter-spacing:.13pt; color:#4b5659;}
+header {border-bottom:.65pt solid #889493; padding-bottom:.09in; margin-bottom:.26in;}
+footer {position:absolute; left:.78in; right:.78in; bottom:.33in; padding-top:.075in; border-top:.55pt solid #abb3b3;}
+footer span {font-variant-numeric:tabular-nums;}
+h1,h2,h3 {color:#1a2e31; font-weight:normal;}
+h1 {font-size:25.7pt; line-height:1.07; letter-spacing:-.4pt; margin:.11in 0 .15in; text-align:center; text-wrap:balance;}
+.byline,.affiliation {text-align:center;}
+.byline {font-size:12.8pt; margin:0 0 .035in;}
+.affiliation {font-size:10.7pt; color:#41494c; margin:0 0 .22in;}
+.abstract {margin:.14in .20in .25in; padding:.12in .06in .13in; border-top:.62pt solid #849392; border-bottom:.62pt solid #849392;}
+.abstract h2 {font-size:12.2pt; font-weight:bold; margin:.02in 0 .04in; text-align:center;}
+.abstract p {font-size:10.65pt; line-height:1.41; margin:0;}
+h2 {font-size:19.5pt; line-height:1.13; margin:.12in 0 .095in;}
+h3 {font-size:14pt; font-weight:bold; line-height:1.14; margin:.16in 0 .075in;}
+h3.firstheading {margin-top:0;}
+p {margin:.07in 0 .11in; orphans:2; widows:2;}
+.table-title {font-weight:bold; margin:.14in 0 .045in; font-size:10.6pt;}
+table {border-collapse:collapse; width:100%; font:9.2pt/1.25 Arial,"Liberation Sans",sans-serif; font-variant-numeric:tabular-nums; border-top:1pt solid #415558; border-bottom:.8pt solid #415558; margin:0 0 .055in;}
+th,td {text-align:left; padding:4px 6px; vertical-align:top;}
+th {font-weight:bold; border-bottom:.6pt solid #8e9c9e; color:#253638;}
+tbody tr+tr {border-top:.3pt solid #d8dddd;}
+td.num,th.num {text-align:right;}
+.vartable table {font-size:8.9pt; line-height:1.24;}
+.vartable th,.vartable td {padding:5px 4px;}
+.vartable td:first-child {width:11%;}
+.vartable td:nth-child(2) {width:16%;}
+.vartable td:nth-child(4) {width:12%;}
+.vartable td:last-child {width:24%;}
+.note,figcaption {font:9.25pt/1.36 Georgia,"Liberation Serif",serif; color:#334346; margin:.045in 0 .11in;}
+figure {margin:.1in 0 .125in;}
+figure img {width:100%; display:block; object-fit:contain;}
+.daily {height:2.6in;} .forest {height:2.65in;} .gam {height:3.85in;} .explore {height:2.63in;}
+a {color:#254953; text-decoration:underline; text-underline-offset:1px;}
+.ref {margin:0 0 .09in; padding-left:.18in; text-indent:-.18in; font-size:10.5pt; line-height:1.35;}
+h2.appendix-title {margin-top:.24in;}
+code {font:9.15pt "Liberation Mono",monospace;}
+.equation {text-align:center; font-size:14pt; margin:.15in 0; font-style:italic;}
+.ridgeplot {height:2.12in;}
+.supplemental {font-size:10.75pt; line-height:1.38;}
+.supplemental .explore {height:2.36in;}

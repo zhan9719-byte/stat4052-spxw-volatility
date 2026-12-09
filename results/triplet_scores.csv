@@ -1,0 +1,33 @@
+"band","outcome","method","dates","pairs","mae"
+"All","Contract IV","Global shrinkage",42,79706,0.465992796458515
+"Middle","Contract IV","Global shrinkage",42,24782,0.416034418153083
+"Narrow","Contract IV","Global shrinkage",41,23289,0.363390699239023
+"Wide","Contract IV","Global shrinkage",42,31635,0.577926682409336
+"All","Local gap","Global shrinkage",42,79706,0.00967689206605499
+"Middle","Local gap","Global shrinkage",42,24782,0.00584330854950416
+"Narrow","Local gap","Global shrinkage",41,23289,0.0043543136957111
+"Wide","Local gap","Global shrinkage",42,31635,0.0169917029264367
+"All","Contract IV","Interpolation",42,79706,0.466117427267312
+"Middle","Contract IV","Interpolation",42,24782,0.416051831957893
+"Narrow","Contract IV","Interpolation",41,23289,0.363394576530808
+"Wide","Contract IV","Interpolation",42,31635,0.578253765692037
+"All","Local gap","Interpolation",42,79706,0.00989493327946166
+"Middle","Local gap","Interpolation",42,24782,0.00582983108630934
+"Narrow","Local gap","Interpolation",41,23289,0.0043412137188681
+"Wide","Local gap","Interpolation",42,31635,0.0176421395986599
+"All","Contract IV","Persistence",42,79706,0.46549262233207
+"Middle","Contract IV","Persistence",42,24782,0.415979006931531
+"Narrow","Contract IV","Persistence",41,23289,0.363386724380362
+"Wide","Contract IV","Persistence",42,31635,0.576583564258711
+"All","Local gap","Persistence",42,79706,0.0114481291359743
+"Middle","Local gap","Persistence",42,24782,0.00767442830766109
+"Narrow","Local gap","Persistence",41,23289,0.00558690630950802
+"Wide","Local gap","Persistence",42,31635,0.0188281849644234
+"All","Contract IV","Spread shrinkage",42,79706,0.465911246136904
+"Middle","Contract IV","Spread shrinkage",42,24782,0.416041943819865
+"Narrow","Contract IV","Spread shrinkage",41,23289,0.363393489451178
+"Wide","Contract IV","Spread shrinkage",42,31635,0.577681551571062
+"All","Local gap","Spread shrinkage",42,79706,0.00958992224822682
+"Middle","Local gap","Spread shrinkage",42,24782,0.005819411958041
+"Narrow","Local gap","Spread shrinkage",41,23289,0.0043380329564772
+"Wide","Local gap","Spread shrinkage",42,31635,0.0167349653005652

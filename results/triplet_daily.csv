@@ -1,0 +1,1337 @@
+"date","band","outcome","method","n","mae"
+2022-11-01,"All","Local gap","Persistence",2018,0.0107984915557959
+2022-11-02,"All","Local gap","Persistence",1764,0.0116543074452002
+2022-11-03,"All","Local gap","Persistence",1881,0.0115967686050143
+2022-11-04,"All","Local gap","Persistence",1992,0.011582923346791
+2022-11-07,"All","Local gap","Persistence",1981,0.011481790682115
+2022-11-08,"All","Local gap","Persistence",2085,0.0113525994632865
+2022-11-09,"All","Local gap","Persistence",1962,0.0110535747455625
+2022-11-10,"All","Local gap","Persistence",1458,0.0114314670836327
+2022-11-11,"All","Local gap","Persistence",1818,0.010581563858767
+2022-11-14,"All","Local gap","Persistence",1822,0.0109103158704026
+2022-11-15,"All","Local gap","Persistence",1861,0.0112126289438366
+2022-11-16,"All","Local gap","Persistence",1896,0.0108357170738896
+2022-11-17,"All","Local gap","Persistence",1984,0.00986353245259286
+2022-11-18,"All","Local gap","Persistence",2021,0.0110284684062158
+2022-11-21,"All","Local gap","Persistence",1958,0.0119049088770155
+2022-11-22,"All","Local gap","Persistence",1843,0.0118146735473485
+2022-11-23,"All","Local gap","Persistence",1843,0.0118359240670405
+2022-11-25,"All","Local gap","Persistence",1757,0.0211557284693425
+2022-11-28,"All","Local gap","Persistence",1549,0.0205203746417087
+2022-11-29,"All","Local gap","Persistence",1734,0.00888252103961036
+2022-11-30,"All","Local gap","Persistence",1487,0.0110834163380146
+2022-12-01,"All","Local gap","Persistence",1763,0.0109742894732106
+2022-12-02,"All","Local gap","Persistence",1776,0.0111891963179464
+2022-12-05,"All","Local gap","Persistence",1756,0.0110787410510902
+2022-12-06,"All","Local gap","Persistence",1797,0.0114189534842206
+2022-12-07,"All","Local gap","Persistence",1982,0.0113503753469876
+2022-12-08,"All","Local gap","Persistence",1924,0.0114811281700225
+2022-12-09,"All","Local gap","Persistence",1976,0.0107055972162677
+2022-12-12,"All","Local gap","Persistence",1745,0.00826212209169365
+2022-12-13,"All","Local gap","Persistence",1898,0.00953672685483925
+2022-12-14,"All","Local gap","Persistence",1840,0.0101312906264932
+2022-12-15,"All","Local gap","Persistence",1722,0.011636217701514
+2022-12-16,"All","Local gap","Persistence",2016,0.010921011384036
+2022-12-19,"All","Local gap","Persistence",2024,0.0119989074949809
+2022-12-20,"All","Local gap","Persistence",2024,0.010581866883117
+2022-12-21,"All","Local gap","Persistence",2036,0.0110947322766792
+2022-12-22,"All","Local gap","Persistence",2129,0.0105899228817736
+2022-12-23,"All","Local gap","Persistence",2168,0.010756315838605
+2022-12-27,"All","Local gap","Persistence",2130,0.010766758651234
+2022-12-28,"All","Local gap","Persistence",2068,0.0111287628449887
+2022-12-29,"All","Local gap","Persistence",2020,0.0118475206663524
+2022-12-30,"All","Local gap","Persistence",2198,0.0107892899416831
+2022-11-01,"Narrow","Local gap","Persistence",770,0.00554646273964159
+2022-11-02,"Narrow","Local gap","Persistence",730,0.00661146830832774
+2022-11-03,"Narrow","Local gap","Persistence",438,0.00537647368993303
+2022-11-04,"Narrow","Local gap","Persistence",793,0.005825329083485
+2022-11-07,"Narrow","Local gap","Persistence",639,0.00560830327644903
+2022-11-08,"Narrow","Local gap","Persistence",719,0.00543634468066312
+2022-11-09,"Narrow","Local gap","Persistence",702,0.00574610907610922
+2022-11-10,"Narrow","Local gap","Persistence",545,0.006839858089413
+2022-11-11,"Narrow","Local gap","Persistence",522,0.00475143146019591
+2022-11-14,"Narrow","Local gap","Persistence",378,0.00395075921726764
+2022-11-15,"Narrow","Local gap","Persistence",639,0.00548140143329117
+2022-11-16,"Narrow","Local gap","Persistence",398,0.00522343024647052
+2022-11-17,"Narrow","Local gap","Persistence",639,0.00493000037260606
+2022-11-18,"Narrow","Local gap","Persistence",692,0.00545183273694843
+2022-11-21,"Narrow","Local gap","Persistence",860,0.00756016385197494
+2022-11-22,"Narrow","Local gap","Persistence",700,0.00657118639455788
+2022-11-23,"Narrow","Local gap","Persistence",662,0.00498734390735164
+2022-11-25,"Narrow","Local gap","Persistence",589,0.0210435132185301
+2022-11-29,"Narrow","Local gap","Persistence",713,0.00452689123756125
+2022-11-30,"Narrow","Local gap","Persistence",509,0.00530981180029344
+2022-12-01,"Narrow","Local gap","Persistence",344,0.00484312984496155
+2022-12-02,"Narrow","Local gap","Persistence",630,0.0049003303099019
+2022-12-05,"Narrow","Local gap","Persistence",564,0.00483163548478724
+2022-12-06,"Narrow","Local gap","Persistence",613,0.00568957363055634
+2022-12-07,"Narrow","Local gap","Persistence",502,0.00617216989186131
+2022-12-08,"Narrow","Local gap","Persistence",665,0.00576292087361284
+2022-12-09,"Narrow","Local gap","Persistence",617,0.00470114397038235
+2022-12-12,"Narrow","Local gap","Persistence",553,0.00449134913459027
+2022-12-13,"Narrow","Local gap","Persistence",436,0.00487919633755621
+2022-12-14,"Narrow","Local gap","Persistence",166,0.00444591747944161
+2022-12-15,"Narrow","Local gap","Persistence",31,0.00282451612903306
+2022-12-16,"Narrow","Local gap","Persistence",306,0.00473832347753931
+2022-12-19,"Narrow","Local gap","Persistence",437,0.00508041444190178
+2022-12-20,"Narrow","Local gap","Persistence",581,0.00484432587492832
+2022-12-21,"Narrow","Local gap","Persistence",634,0.00501719710625887
+2022-12-22,"Narrow","Local gap","Persistence",595,0.00504373869547824
+2022-12-23,"Narrow","Local gap","Persistence",410,0.00464810888501755
+2022-12-27,"Narrow","Local gap","Persistence",557,0.00448839645493159
+2022-12-28,"Narrow","Local gap","Persistence",644,0.00494084017302576
+2022-12-29,"Narrow","Local gap","Persistence",555,0.00499184470184473
+2022-12-30,"Narrow","Local gap","Persistence",812,0.00494997097114717
+2022-11-01,"Middle","Local gap","Persistence",668,0.00753393056419626
+2022-11-02,"Middle","Local gap","Persistence",534,0.00944012023660894
+2022-11-03,"Middle","Local gap","Persistence",690,0.0079567380952379
+2022-11-04,"Middle","Local gap","Persistence",493,0.00830018030674063
+2022-11-07,"Middle","Local gap","Persistence",625,0.00810066273015863
+2022-11-08,"Middle","Local gap","Persistence",673,0.00756955612160676
+2022-11-09,"Middle","Local gap","Persistence",616,0.00738077026643979
+2022-11-10,"Middle","Local gap","Persistence",483,0.00971925104341262
+2022-11-11,"Middle","Local gap","Persistence",614,0.00648461383847827
+2022-11-14,"Middle","Local gap","Persistence",672,0.00565020508550652
+2022-11-15,"Middle","Local gap","Persistence",596,0.0079659071721528
+2022-11-16,"Middle","Local gap","Persistence",651,0.00749193139980004
+2022-11-17,"Middle","Local gap","Persistence",662,0.00638028163368538
+2022-11-18,"Middle","Local gap","Persistence",651,0.00668714951075537
+2022-11-21,"Middle","Local gap","Persistence",553,0.00906053717429818
+2022-11-22,"Middle","Local gap","Persistence",565,0.00922095198508472
+2022-11-23,"Middle","Local gap","Persistence",541,0.00741244586744131
+2022-11-25,"Middle","Local gap","Persistence",524,0.0207565840451957
+2022-11-28,"Middle","Local gap","Persistence",46,0.00976029503105635
+2022-11-29,"Middle","Local gap","Persistence",528,0.00699864916754131
+2022-11-30,"Middle","Local gap","Persistence",457,0.00769298620963273
+2022-12-01,"Middle","Local gap","Persistence",566,0.00566327927814267
+2022-12-02,"Middle","Local gap","Persistence",539,0.00718086445558159
+2022-12-05,"Middle","Local gap","Persistence",558,0.00777792889856047
+2022-12-06,"Middle","Local gap","Persistence",545,0.00822120380078643
+2022-12-07,"Middle","Local gap","Persistence",626,0.00715432420703209
+2022-12-08,"Middle","Local gap","Persistence",587,0.00703098855479174
+2022-12-09,"Middle","Local gap","Persistence",662,0.006805464469233
+2022-12-12,"Middle","Local gap","Persistence",591,0.00588906620874902
+2022-12-13,"Middle","Local gap","Persistence",687,0.00636871547343155
+2022-12-14,"Middle","Local gap","Persistence",603,0.00585536305043751
+2022-12-15,"Middle","Local gap","Persistence",476,0.00516766230851313
+2022-12-16,"Middle","Local gap","Persistence",631,0.00708684498940059
+2022-12-19,"Middle","Local gap","Persistence",648,0.00841994464040777
+2022-12-20,"Middle","Local gap","Persistence",632,0.00677626783202735
+2022-12-21,"Middle","Local gap","Persistence",622,0.00772901353061117
+2022-12-22,"Middle","Local gap","Persistence",701,0.00689623324646522
+2022-12-23,"Middle","Local gap","Persistence",748,0.00643199627578315
+2022-12-27,"Middle","Local gap","Persistence",696,0.00660476135534317
+2022-12-28,"Middle","Local gap","Persistence",613,0.00759424661436082
+2022-12-29,"Middle","Local gap","Persistence",631,0.00702291694966415
+2022-12-30,"Middle","Local gap","Persistence",578,0.00708515529741308
+2022-11-01,"Wide","Local gap","Persistence",580,0.0215308862641191
+2022-11-02,"Wide","Local gap","Persistence",500,0.0213816045238095
+2022-11-03,"Wide","Local gap","Persistence",753,0.0185504342418685
+2022-11-04,"Wide","Local gap","Persistence",706,0.0203423632469984
+2022-11-07,"Wide","Local gap","Persistence",717,0.0196636085652299
+2022-11-08,"Wide","Local gap","Persistence",693,0.0211646851164708
+2022-11-09,"Wide","Local gap","Persistence",644,0.0203521593093759
+2022-11-10,"Wide","Local gap","Persistence",430,0.0191743211517164
+2022-11-11,"Wide","Local gap","Persistence",682,0.0187323797304846
+2022-11-14,"Wide","Local gap","Persistence",772,0.0188967237231683
+2022-11-15,"Wide","Local gap","Persistence",626,0.0201540036325938
+2022-11-16,"Wide","Local gap","Persistence",847,0.016042912624238
+2022-11-17,"Wide","Local gap","Persistence",683,0.0178553904924586
+2022-11-18,"Wide","Local gap","Persistence",678,0.020888690359133
+2022-11-21,"Wide","Local gap","Persistence",545,0.0216469607543322
+2022-11-22,"Wide","Local gap","Persistence",578,0.020700302768166
+2022-11-23,"Wide","Local gap","Persistence",640,0.0226591455853173
+2022-11-25,"Wide","Local gap","Persistence",644,0.0215831298062701
+2022-11-28,"Wide","Local gap","Persistence",1503,0.0208496917821545
+2022-11-29,"Wide","Local gap","Persistence",493,0.0171994549084004
+2022-11-30,"Wide","Local gap","Persistence",521,0.0196979869298968
+2022-12-01,"Wide","Local gap","Persistence",853,0.0169709491244722
+2022-12-02,"Wide","Local gap","Persistence",607,0.0212756484742605
+2022-12-05,"Wide","Local gap","Persistence",634,0.0195412343011003
+2022-12-06,"Wide","Local gap","Persistence",639,0.0196425582225113
+2022-12-07,"Wide","Local gap","Persistence",854,0.0174700324337388
+2022-12-08,"Wide","Local gap","Persistence",672,0.0210270207388513
+2022-12-09,"Wide","Local gap","Persistence",697,0.0197251603887904
+2022-12-12,"Wide","Local gap","Persistence",601,0.0140653059055014
+2022-12-13,"Wide","Local gap","Persistence",775,0.0149652521768554
+2022-12-14,"Wide","Local gap","Persistence",1071,0.0134199519437408
+2022-12-15,"Wide","Local gap","Persistence",1215,0.014395226027288
+2022-12-16,"Wide","Local gap","Persistence",1079,0.0149166198125837
+2022-12-19,"Wide","Local gap","Persistence",939,0.0176885234629883
+2022-12-20,"Wide","Local gap","Persistence",811,0.0176578840545673
+2022-12-21,"Wide","Local gap","Persistence",780,0.0187186224793726
+2022-12-22,"Wide","Local gap","Persistence",833,0.0176598580860916
+2022-12-23,"Wide","Local gap","Persistence",1010,0.0164384503771808
+2022-12-27,"Wide","Local gap","Persistence",877,0.0180572921304592
+2022-12-28,"Wide","Local gap","Persistence",811,0.0187140657427926
+2022-12-29,"Wide","Local gap","Persistence",834,0.0200600207928896
+2022-12-30,"Wide","Local gap","Persistence",808,0.0193072563135436
+2022-11-01,"All","Contract IV","Persistence",2018,0.219543904856293
+2022-11-02,"All","Contract IV","Persistence",1764,0.568093480725624
+2022-11-03,"All","Contract IV","Persistence",1881,0.717528920786816
+2022-11-04,"All","Contract IV","Persistence",1992,0.315851506024096
+2022-11-07,"All","Contract IV","Persistence",1981,0.153161282180717
+2022-11-08,"All","Contract IV","Persistence",2085,0.935049112709832
+2022-11-09,"All","Contract IV","Persistence",1962,0.325909582059123
+2022-11-10,"All","Contract IV","Persistence",1458,0.532110288065844
+2022-11-11,"All","Contract IV","Persistence",1818,0.62948399339934
+2022-11-14,"All","Contract IV","Persistence",1822,0.196769703622393
+2022-11-15,"All","Contract IV","Persistence",1861,0.476696883396024
+2022-11-16,"All","Contract IV","Persistence",1896,0.55600996835443
+2022-11-17,"All","Contract IV","Persistence",1984,0.314843195564516
+2022-11-18,"All","Contract IV","Persistence",2021,0.387798070262246
+2022-11-21,"All","Contract IV","Persistence",1958,0.5417373340143
+2022-11-22,"All","Contract IV","Persistence",1843,0.380922734671731
+2022-11-23,"All","Contract IV","Persistence",1843,0.338528974498101
+2022-11-25,"All","Contract IV","Persistence",1757,0.225382754695504
+2022-11-28,"All","Contract IV","Persistence",1549,0.618742027114267
+2022-11-29,"All","Contract IV","Persistence",1734,0.347142041522491
+2022-11-30,"All","Contract IV","Persistence",1487,0.525500134498991
+2022-12-01,"All","Contract IV","Persistence",1763,0.408202552467385
+2022-12-02,"All","Contract IV","Persistence",1776,0.565382432432432
+2022-12-05,"All","Contract IV","Persistence",1756,0.274516230068337
+2022-12-06,"All","Contract IV","Persistence",1797,0.439400946021146
+2022-12-07,"All","Contract IV","Persistence",1982,0.27064858728557
+2022-12-08,"All","Contract IV","Persistence",1924,0.149378170478171
+2022-12-09,"All","Contract IV","Persistence",1976,0.148311740890688
+2022-12-12,"All","Contract IV","Persistence",1745,1.2837706017192
+2022-12-13,"All","Contract IV","Persistence",1898,1.26614720758693
+2022-12-14,"All","Contract IV","Persistence",1840,1.11911016304348
+2022-12-15,"All","Contract IV","Persistence",1722,0.282728803716609
+2022-12-16,"All","Contract IV","Persistence",2016,0.432888095238095
+2022-12-19,"All","Contract IV","Persistence",2024,0.36846121541502
+2022-12-20,"All","Contract IV","Persistence",2024,0.414390662055336
+2022-12-21,"All","Contract IV","Persistence",2036,0.469798722986248
+2022-12-22,"All","Contract IV","Persistence",2129,0.757010850164396
+2022-12-23,"All","Contract IV","Persistence",2168,0.457383579335793
+2022-12-27,"All","Contract IV","Persistence",2130,0.430758356807512
+2022-12-28,"All","Contract IV","Persistence",2068,0.263977562862669
+2022-12-29,"All","Contract IV","Persistence",2020,0.292541831683168
+2022-12-30,"All","Contract IV","Persistence",2198,0.14907593266606
+2022-11-01,"Narrow","Contract IV","Persistence",770,0.175568961038961
+2022-11-02,"Narrow","Contract IV","Persistence",730,0.445280547945205
+2022-11-03,"Narrow","Contract IV","Persistence",438,0.575923287671233
+2022-11-04,"Narrow","Contract IV","Persistence",793,0.126909962168979
+2022-11-07,"Narrow","Contract IV","Persistence",639,0.049036463223787
+2022-11-08,"Narrow","Contract IV","Persistence",719,0.794723922114047
+2022-11-09,"Narrow","Contract IV","Persistence",702,0.229900284900285
+2022-11-10,"Narrow","Contract IV","Persistence",545,0.419219816513762
+2022-11-11,"Narrow","Contract IV","Persistence",522,0.565067432950192
+2022-11-14,"Narrow","Contract IV","Persistence",378,0.110363756613757
+2022-11-15,"Narrow","Contract IV","Persistence",639,0.37269014084507
+2022-11-16,"Narrow","Contract IV","Persistence",398,0.43134648241206
+2022-11-17,"Narrow","Contract IV","Persistence",639,0.187875430359938
+2022-11-18,"Narrow","Contract IV","Persistence",692,0.325203757225433
+2022-11-21,"Narrow","Contract IV","Persistence",860,0.586877906976744
+2022-11-22,"Narrow","Contract IV","Persistence",700,0.298355285714286
+2022-11-23,"Narrow","Contract IV","Persistence",662,0.264211782477341
+2022-11-25,"Narrow","Contract IV","Persistence",589,0.0913130730050932
+2022-11-29,"Narrow","Contract IV","Persistence",713,0.301873772791024
+2022-11-30,"Narrow","Contract IV","Persistence",509,0.395533988212181
+2022-12-01,"Narrow","Contract IV","Persistence",344,0.413268023255814
+2022-12-02,"Narrow","Contract IV","Persistence",630,0.538432380952381
+2022-12-05,"Narrow","Contract IV","Persistence",564,0.152381205673759
+2022-12-06,"Narrow","Contract IV","Persistence",613,0.339041435562806
+2022-12-07,"Narrow","Contract IV","Persistence",502,0.278351593625498
+2022-12-08,"Narrow","Contract IV","Persistence",665,0.111874736842105
+2022-12-09,"Narrow","Contract IV","Persistence",617,0.0906748784440843
+2022-12-12,"Narrow","Contract IV","Persistence",553,1.03629150090416
+2022-12-13,"Narrow","Contract IV","Persistence",436,1.22292293577982
+2022-12-14,"Narrow","Contract IV","Persistence",166,0.903037951807229
+2022-12-15,"Narrow","Contract IV","Persistence",31,0.0929935483870967
+2022-12-16,"Narrow","Contract IV","Persistence",306,0.309061764705882
+2022-12-19,"Narrow","Contract IV","Persistence",437,0.311941647597254
+2022-12-20,"Narrow","Contract IV","Persistence",581,0.41838743545611
+2022-12-21,"Narrow","Contract IV","Persistence",634,0.387350157728707
+2022-12-22,"Narrow","Contract IV","Persistence",595,0.633282016806723
+2022-12-23,"Narrow","Contract IV","Persistence",410,0.282034146341464
+2022-12-27,"Narrow","Contract IV","Persistence",557,0.333302333931777
+2022-12-28,"Narrow","Contract IV","Persistence",644,0.159091770186335
+2022-12-29,"Narrow","Contract IV","Persistence",555,0.0726320720720721
+2022-12-30,"Narrow","Contract IV","Persistence",812,0.0652261083743842
+2022-11-01,"Middle","Contract IV","Persistence",668,0.253580538922156
+2022-11-02,"Middle","Contract IV","Persistence",534,0.458526966292135
+2022-11-03,"Middle","Contract IV","Persistence",690,0.667136376811594
+2022-11-04,"Middle","Contract IV","Persistence",493,0.199587018255578
+2022-11-07,"Middle","Contract IV","Persistence",625,0.0794910400000002
+2022-11-08,"Middle","Contract IV","Persistence",673,0.881875928677563
+2022-11-09,"Middle","Contract IV","Persistence",616,0.262741883116883
+2022-11-10,"Middle","Contract IV","Persistence",483,0.467289026915114
+2022-11-11,"Middle","Contract IV","Persistence",614,0.554190553745928
+2022-11-14,"Middle","Contract IV","Persistence",672,0.121792857142857
+2022-11-15,"Middle","Contract IV","Persistence",596,0.503937583892617
+2022-11-16,"Middle","Contract IV","Persistence",651,0.546094930875576
+2022-11-17,"Middle","Contract IV","Persistence",662,0.34076752265861
+2022-11-18,"Middle","Contract IV","Persistence",651,0.393099692780338
+2022-11-21,"Middle","Contract IV","Persistence",553,0.564812477396022
+2022-11-22,"Middle","Contract IV","Persistence",565,0.294967610619469
+2022-11-23,"Middle","Contract IV","Persistence",541,0.238154898336414
+2022-11-25,"Middle","Contract IV","Persistence",524,0.162033778625954
+2022-11-28,"Middle","Contract IV","Persistence",46,0.498758695652174
+2022-11-29,"Middle","Contract IV","Persistence",528,0.411050189393939
+2022-11-30,"Middle","Contract IV","Persistence",457,0.417268271334792
+2022-12-01,"Middle","Contract IV","Persistence",566,0.407842932862191
+2022-12-02,"Middle","Contract IV","Persistence",539,0.592425417439703
+2022-12-05,"Middle","Contract IV","Persistence",558,0.251822222222222
+2022-12-06,"Middle","Contract IV","Persistence",545,0.409518899082569
+2022-12-07,"Middle","Contract IV","Persistence",626,0.290485623003195
+2022-12-08,"Middle","Contract IV","Persistence",587,0.115660988074957
+2022-12-09,"Middle","Contract IV","Persistence",662,0.112553625377643
+2022-12-12,"Middle","Contract IV","Persistence",591,1.20246023688663
+2022-12-13,"Middle","Contract IV","Persistence",687,1.32897903930131
+2022-12-14,"Middle","Contract IV","Persistence",603,1.04344145936982
+2022-12-15,"Middle","Contract IV","Persistence",476,0.104671848739496
+2022-12-16,"Middle","Contract IV","Persistence",631,0.349768779714739
+2022-12-19,"Middle","Contract IV","Persistence",648,0.307412345679012
+2022-12-20,"Middle","Contract IV","Persistence",632,0.427038291139241
+2022-12-21,"Middle","Contract IV","Persistence",622,0.426849196141479
+2022-12-22,"Middle","Contract IV","Persistence",701,0.704028530670471
+2022-12-23,"Middle","Contract IV","Persistence",748,0.344753877005348
+2022-12-27,"Middle","Contract IV","Persistence",696,0.350073275862069
+2022-12-28,"Middle","Contract IV","Persistence",613,0.168401468189233
+2022-12-29,"Middle","Contract IV","Persistence",631,0.102376545166403
+2022-12-30,"Middle","Contract IV","Persistence",578,0.113395847750865
+2022-11-01,"Wide","Contract IV","Persistence",580,0.238723620689655
+2022-11-02,"Wide","Contract IV","Persistence",500,0.8644174
+2022-11-03,"Wide","Contract IV","Persistence",753,0.846073572377158
+2022-11-04,"Wide","Contract IV","Persistence",706,0.60926373937677
+2022-11-07,"Wide","Contract IV","Persistence",717,0.310176150627615
+2022-11-08,"Wide","Contract IV","Persistence",693,1.13227763347763
+2022-11-09,"Wide","Contract IV","Persistence",644,0.490986956521739
+2022-11-10,"Wide","Contract IV","Persistence",430,0.748003255813953
+2022-11-11,"Wide","Contract IV","Persistence",682,0.746574340175953
+2022-11-14,"Wide","Contract IV","Persistence",772,0.304342098445596
+2022-11-15,"Wide","Contract IV","Persistence",626,0.556928274760383
+2022-11-16,"Wide","Contract IV","Persistence",847,0.622209208972845
+2022-11-17,"Wide","Contract IV","Persistence",683,0.408504245973646
+2022-11-18,"Wide","Contract IV","Persistence",678,0.446594395280236
+2022-11-21,"Wide","Contract IV","Persistence",545,0.44709247706422
+2022-11-22,"Wide","Contract IV","Persistence",578,0.564939792387543
+2022-11-23,"Wide","Contract IV","Persistence",640,0.50024828125
+2022-11-25,"Wide","Contract IV","Persistence",644,0.399547204968944
+2022-11-28,"Wide","Contract IV","Persistence",1503,0.622414171656687
+2022-11-29,"Wide","Contract IV","Persistence",493,0.344165922920892
+2022-11-30,"Wide","Contract IV","Persistence",521,0.747409404990403
+2022-12-01,"Wide","Contract IV","Persistence",853,0.40639835873388
+2022-12-02,"Wide","Contract IV","Persistence",607,0.569340197693575
+2022-12-05,"Wide","Contract IV","Persistence",634,0.403139905362776
+2022-12-06,"Wide","Contract IV","Persistence",639,0.561163223787168
+2022-12-07,"Wide","Contract IV","Persistence",854,0.25157962529274
+2022-12-08,"Wide","Contract IV","Persistence",672,0.215943303571429
+2022-12-09,"Wide","Contract IV","Persistence",697,0.233295695839311
+2022-12-12,"Wide","Contract IV","Persistence",601,1.59144176372712
+2022-12-13,"Wide","Contract IV","Persistence",775,1.23476696774194
+2022-12-14,"Wide","Contract IV","Persistence",1071,1.19520373482726
+2022-12-15,"Wide","Contract IV","Persistence",1215,0.3573270781893
+2022-12-16,"Wide","Contract IV","Persistence",1079,0.51661297497683
+2022-12-19,"Wide","Contract IV","Persistence",939,0.436894355697551
+2022-12-20,"Wide","Contract IV","Persistence",811,0.401671270036991
+2022-12-21,"Wide","Contract IV","Persistence",780,0.571064102564103
+2022-12-22,"Wide","Contract IV","Persistence",833,0.889975150060024
+2022-12-23,"Wide","Contract IV","Persistence",1010,0.611977920792079
+2022-12-27,"Wide","Contract IV","Persistence",877,0.556687457240593
+2022-12-28,"Wide","Contract IV","Persistence",811,0.419507274969174
+2022-12-29,"Wide","Contract IV","Persistence",834,0.582762709832134
+2022-12-30,"Wide","Contract IV","Persistence",808,0.25886448019802
+2022-11-01,"All","Local gap","Interpolation",2018,0.00902406657006126
+2022-11-02,"All","Local gap","Interpolation",1764,0.00963753000935821
+2022-11-03,"All","Local gap","Interpolation",1881,0.00890788482148129
+2022-11-04,"All","Local gap","Interpolation",1992,0.00945420994712235
+2022-11-07,"All","Local gap","Interpolation",1981,0.00935292220539572
+2022-11-08,"All","Local gap","Interpolation",2085,0.00868289145826194
+2022-11-09,"All","Local gap","Interpolation",1962,0.00947953950455481
+2022-11-10,"All","Local gap","Interpolation",1458,0.00869884613081625
+2022-11-11,"All","Local gap","Interpolation",1818,0.00986446426388685
+2022-11-14,"All","Local gap","Interpolation",1822,0.0102264299217674
+2022-11-15,"All","Local gap","Interpolation",1861,0.0105552734689933
+2022-11-16,"All","Local gap","Interpolation",1896,0.0100651598372327
+2022-11-17,"All","Local gap","Interpolation",1984,0.00952907382380171
+2022-11-18,"All","Local gap","Interpolation",2021,0.0106241046197466
+2022-11-21,"All","Local gap","Interpolation",1958,0.011061655303328
+2022-11-22,"All","Local gap","Interpolation",1843,0.0104576082446823
+2022-11-23,"All","Local gap","Interpolation",1843,0.0108989938333806
+2022-11-25,"All","Local gap","Interpolation",1757,0.0200953154023893
+2022-11-28,"All","Local gap","Interpolation",1549,0.00824262428769862
+2022-11-29,"All","Local gap","Interpolation",1734,0.00933277394142449
+2022-11-30,"All","Local gap","Interpolation",1487,0.0098134549592603
+2022-12-01,"All","Local gap","Interpolation",1763,0.0109681579243534
+2022-12-02,"All","Local gap","Interpolation",1776,0.0097131663862914
+2022-12-05,"All","Local gap","Interpolation",1756,0.00954397337350073
+2022-12-06,"All","Local gap","Interpolation",1797,0.00955130641525047
+2022-12-07,"All","Local gap","Interpolation",1982,0.0104686255974098
+2022-12-08,"All","Local gap","Interpolation",1924,0.00913980736677844
+2022-12-09,"All","Local gap","Interpolation",1976,0.00869249379065036
+2022-12-12,"All","Local gap","Interpolation",1745,0.00751129660374639
+2022-12-13,"All","Local gap","Interpolation",1898,0.00980473847704227
+2022-12-14,"All","Local gap","Interpolation",1840,0.00828815151198438
+2022-12-15,"All","Local gap","Interpolation",1722,0.00972363131706328
+2022-12-16,"All","Local gap","Interpolation",2016,0.00983768120575416
+2022-12-19,"All","Local gap","Interpolation",2024,0.0100066819299361
+2022-12-20,"All","Local gap","Interpolation",2024,0.00947609691636866
+2022-12-21,"All","Local gap","Interpolation",2036,0.0092240903423761
+2022-12-22,"All","Local gap","Interpolation",2129,0.00945398054726966
+2022-12-23,"All","Local gap","Interpolation",2168,0.00978273436127219
+2022-12-27,"All","Local gap","Interpolation",2130,0.00969724649072897
+2022-12-28,"All","Local gap","Interpolation",2068,0.010575970925566
+2022-12-29,"All","Local gap","Interpolation",2020,0.0105302901147258
+2022-12-30,"All","Local gap","Interpolation",2198,0.0095922535846773
+2022-11-01,"Narrow","Local gap","Interpolation",770,0.00435246232735517
+2022-11-02,"Narrow","Local gap","Interpolation",730,0.00505453305066321
+2022-11-03,"Narrow","Local gap","Interpolation",438,0.00369868340943704
+2022-11-04,"Narrow","Local gap","Interpolation",793,0.00432565622446774
+2022-11-07,"Narrow","Local gap","Interpolation",639,0.004209541694612
+2022-11-08,"Narrow","Local gap","Interpolation",719,0.00390081688632794
+2022-11-09,"Narrow","Local gap","Interpolation",702,0.00442103208519879
+2022-11-10,"Narrow","Local gap","Interpolation",545,0.00527476052133389
+2022-11-11,"Narrow","Local gap","Interpolation",522,0.00345164112388275
+2022-11-14,"Narrow","Local gap","Interpolation",378,0.0032547656840513
+2022-11-15,"Narrow","Local gap","Interpolation",639,0.00463863216335058
+2022-11-16,"Narrow","Local gap","Interpolation",398,0.00351368299832515
+2022-11-17,"Narrow","Local gap","Interpolation",639,0.00352998813870885
+2022-11-18,"Narrow","Local gap","Interpolation",692,0.00429342703459036
+2022-11-21,"Narrow","Local gap","Interpolation",860,0.00614461489479514
+2022-11-22,"Narrow","Local gap","Interpolation",700,0.00403546009070299
+2022-11-23,"Narrow","Local gap","Interpolation",662,0.00383209010693889
+2022-11-25,"Narrow","Local gap","Interpolation",589,0.0203834630932169
+2022-11-29,"Narrow","Local gap","Interpolation",713,0.00340154511453959
+2022-11-30,"Narrow","Local gap","Interpolation",509,0.00432580565690595
+2022-12-01,"Narrow","Local gap","Interpolation",344,0.00381234980620149
+2022-12-02,"Narrow","Local gap","Interpolation",630,0.00357236948853626
+2022-12-05,"Narrow","Local gap","Interpolation",564,0.00408348411930872
+2022-12-06,"Narrow","Local gap","Interpolation",613,0.00405441260977553
+2022-12-07,"Narrow","Local gap","Interpolation",502,0.00456666998671991
+2022-12-08,"Narrow","Local gap","Interpolation",665,0.00350257482993183
+2022-12-09,"Narrow","Local gap","Interpolation",617,0.00356934865557644
+2022-12-12,"Narrow","Local gap","Interpolation",553,0.00361080533089557
+2022-12-13,"Narrow","Local gap","Interpolation",436,0.00395020314547826
+2022-12-14,"Narrow","Local gap","Interpolation",166,0.00309192245171138
+2022-12-15,"Narrow","Local gap","Interpolation",31,0.00313497695852565
+2022-12-16,"Narrow","Local gap","Interpolation",306,0.00347296088805888
+2022-12-19,"Narrow","Local gap","Interpolation",437,0.0036408911772186
+2022-12-20,"Narrow","Local gap","Interpolation",581,0.00366850995820012
+2022-12-21,"Narrow","Local gap","Interpolation",634,0.00392865179510304
+2022-12-22,"Narrow","Local gap","Interpolation",595,0.00394804021608642
+2022-12-23,"Narrow","Local gap","Interpolation",410,0.00335341840882679
+2022-12-27,"Narrow","Local gap","Interpolation",557,0.00346433551337959
+2022-12-28,"Narrow","Local gap","Interpolation",644,0.00407545585625562
+2022-12-29,"Narrow","Local gap","Interpolation",555,0.00388356413556423
+2022-12-30,"Narrow","Local gap","Interpolation",812,0.00356221484283361
+2022-11-01,"Middle","Local gap","Interpolation",668,0.00552696570603368
+2022-11-02,"Middle","Local gap","Interpolation",534,0.00766003641281727
+2022-11-03,"Middle","Local gap","Interpolation",690,0.00509440257648938
+2022-11-04,"Middle","Local gap","Interpolation",493,0.00633689565684302
+2022-11-07,"Middle","Local gap","Interpolation",625,0.00629169917460327
+2022-11-08,"Middle","Local gap","Interpolation",673,0.00522374478171661
+2022-11-09,"Middle","Local gap","Interpolation",616,0.00615280393217877
+2022-11-10,"Middle","Local gap","Interpolation",483,0.00749238522462131
+2022-11-11,"Middle","Local gap","Interpolation",614,0.00498592323302839
+2022-11-14,"Middle","Local gap","Interpolation",672,0.00467194822373393
+2022-11-15,"Middle","Local gap","Interpolation",596,0.00675754050572835
+2022-11-16,"Middle","Local gap","Interpolation",651,0.00470980402555287
+2022-11-17,"Middle","Local gap","Interpolation",662,0.00493209155480303
+2022-11-18,"Middle","Local gap","Interpolation",651,0.00523160760002919
+2022-11-21,"Middle","Local gap","Interpolation",553,0.00726552185156614
+2022-11-22,"Middle","Local gap","Interpolation",565,0.00589537914543647
+2022-11-23,"Middle","Local gap","Interpolation",541,0.0055655991990141
+2022-11-25,"Middle","Local gap","Interpolation",524,0.0194959844147583
+2022-11-28,"Middle","Local gap","Interpolation",46,0.00330140959282256
+2022-11-29,"Middle","Local gap","Interpolation",528,0.00570639162184611
+2022-11-30,"Middle","Local gap","Interpolation",457,0.00643643131667724
+2022-12-01,"Middle","Local gap","Interpolation",566,0.00510641854562815
+2022-12-02,"Middle","Local gap","Interpolation",539,0.00560260633769431
+2022-12-05,"Middle","Local gap","Interpolation",558,0.0063154862177845
+2022-12-06,"Middle","Local gap","Interpolation",545,0.00556657769040349
+2022-12-07,"Middle","Local gap","Interpolation",626,0.00536857577326845
+2022-12-08,"Middle","Local gap","Interpolation",587,0.00549437712722629
+2022-12-09,"Middle","Local gap","Interpolation",662,0.00478204118389162
+2022-12-12,"Middle","Local gap","Interpolation",591,0.0046576412110168
+2022-12-13,"Middle","Local gap","Interpolation",687,0.00531209700941145
+2022-12-14,"Middle","Local gap","Interpolation",603,0.00404901302401304
+2022-12-15,"Middle","Local gap","Interpolation",476,0.00423870745092897
+2022-12-16,"Middle","Local gap","Interpolation",631,0.00499008564335834
+2022-12-19,"Middle","Local gap","Interpolation",648,0.00509781963428379
+2022-12-20,"Middle","Local gap","Interpolation",632,0.00521779265873014
+2022-12-21,"Middle","Local gap","Interpolation",622,0.00587462200181594
+2022-12-22,"Middle","Local gap","Interpolation",701,0.00546806611560893
+2022-12-23,"Middle","Local gap","Interpolation",748,0.00485705797470504
+2022-12-27,"Middle","Local gap","Interpolation",696,0.0052289846535968
+2022-12-28,"Middle","Local gap","Interpolation",613,0.00586596105543899
+2022-12-29,"Middle","Local gap","Interpolation",631,0.00536090565491909
+2022-12-30,"Middle","Local gap","Interpolation",578,0.00566350291096814
+2022-11-01,"Wide","Local gap","Interpolation",580,0.0192537194046373
+2022-11-02,"Wide","Local gap","Interpolation",500,0.0184406687301586
+2022-11-03,"Wide","Local gap","Interpolation",753,0.0154323641940175
+2022-11-04,"Wide","Local gap","Interpolation",706,0.0173915740366023
+2022-11-07,"Wide","Local gap","Interpolation",717,0.0166052018994488
+2022-11-08,"Wide","Local gap","Interpolation",693,0.017003695687029
+2022-11-09,"Wide","Local gap","Interpolation",644,0.0181757216799765
+2022-11-10,"Wide","Local gap","Interpolation",430,0.0143938397932815
+2022-11-11,"Wide","Local gap","Interpolation",682,0.0191649303519063
+2022-11-14,"Wide","Local gap","Interpolation",772,0.0184750060654659
+2022-11-15,"Wide","Local gap","Interpolation",626,0.0202105173035165
+2022-11-16,"Wide","Local gap","Interpolation",847,0.0172597577301356
+2022-11-17,"Wide","Local gap","Interpolation",683,0.0195973286039649
+2022-11-18,"Wide","Local gap","Interpolation",678,0.0222632557241185
+2022-11-21,"Wide","Local gap","Interpolation",545,0.0226725113586721
+2022-11-22,"Wide","Local gap","Interpolation",578,0.0226949147305981
+2022-11-23,"Wide","Local gap","Interpolation",640,0.0227172075272817
+2022-11-25,"Wide","Local gap","Interpolation",644,0.0203194310042856
+2022-11-28,"Wide","Local gap","Interpolation",1503,0.00839385241541938
+2022-11-29,"Wide","Local gap","Interpolation",493,0.0217946319907274
+2022-11-30,"Wide","Local gap","Interpolation",521,0.0181368969929625
+2022-12-01,"Wide","Local gap","Interpolation",853,0.0177434715011445
+2022-12-02,"Wide","Local gap","Interpolation",607,0.0197367148406235
+2022-12-05,"Wide","Local gap","Interpolation",634,0.0172430455694849
+2022-12-06,"Wide","Local gap","Interpolation",639,0.0182230952380951
+2022-12-07,"Wide","Local gap","Interpolation",854,0.0176763690476191
+2022-12-08,"Wide","Local gap","Interpolation",672,0.0179026454435941
+2022-12-09,"Wide","Local gap","Interpolation",697,0.0169417049441868
+2022-12-12,"Wide","Local gap","Interpolation",601,0.0139064413807675
+2022-12-13,"Wide","Local gap","Interpolation",775,0.0170808960161704
+2022-12-14,"Wide","Local gap","Interpolation",1071,0.0114802845953196
+2022-12-15,"Wide","Local gap","Interpolation",1215,0.0120405630416679
+2022-12-16,"Wide","Local gap","Interpolation",1079,0.0144775674125072
+2022-12-19,"Wide","Local gap","Interpolation",939,0.0163568345673379
+2022-12-20,"Wide","Local gap","Interpolation",811,0.0169550812733643
+2022-12-21,"Wide","Local gap","Interpolation",780,0.0161993177100678
+2022-12-22,"Wide","Local gap","Interpolation",833,0.0167410880066312
+2022-12-23,"Wide","Local gap","Interpolation",1010,0.0160405813688512
+2022-12-27,"Wide","Local gap","Interpolation",877,0.0172019690141356
+2022-12-28,"Wide","Local gap","Interpolation",811,0.0192980026826852
+2022-12-29,"Wide","Local gap","Interpolation",834,0.0188646000818393
+2022-12-30,"Wide","Local gap","Interpolation",808,0.0184625621834161
+2022-11-01,"All","Contract IV","Interpolation",2018,0.220504198027636
+2022-11-02,"All","Contract IV","Interpolation",1764,0.56938261643811
+2022-11-03,"All","Contract IV","Interpolation",1881,0.718331450722767
+2022-11-04,"All","Contract IV","Interpolation",1992,0.315388878424849
+2022-11-07,"All","Contract IV","Interpolation",1981,0.152687169038404
+2022-11-08,"All","Contract IV","Interpolation",2085,0.933161903543831
+2022-11-09,"All","Contract IV","Interpolation",1962,0.327003903410838
+2022-11-10,"All","Contract IV","Interpolation",1458,0.532093359189583
+2022-11-11,"All","Contract IV","Interpolation",1818,0.630488129332775
+2022-11-14,"All","Contract IV","Interpolation",1822,0.196605847250536
+2022-11-15,"All","Contract IV","Interpolation",1861,0.477203311352806
+2022-11-16,"All","Contract IV","Interpolation",1896,0.559282217540137
+2022-11-17,"All","Contract IV","Interpolation",1984,0.317351942258513
+2022-11-18,"All","Contract IV","Interpolation",2021,0.391466931468663
+2022-11-21,"All","Contract IV","Interpolation",1958,0.544791485086245
+2022-11-22,"All","Contract IV","Interpolation",1843,0.38297357226047
+2022-11-23,"All","Contract IV","Interpolation",1843,0.340640342716758
+2022-11-25,"All","Contract IV","Interpolation",1757,0.226236508091948
+2022-11-28,"All","Contract IV","Interpolation",1549,0.616742467586718
+2022-11-29,"All","Contract IV","Interpolation",1734,0.350337936347742
+2022-11-30,"All","Contract IV","Interpolation",1487,0.523890917015436
+2022-12-01,"All","Contract IV","Interpolation",1763,0.41160024358732
+2022-12-02,"All","Contract IV","Interpolation",1776,0.56782385722417
+2022-12-05,"All","Contract IV","Interpolation",1756,0.272502748683549
+2022-12-06,"All","Contract IV","Interpolation",1797,0.437550369748504
+2022-12-07,"All","Contract IV","Interpolation",1982,0.268093656285692
+2022-12-08,"All","Contract IV","Interpolation",1924,0.149929807486923
+2022-12-09,"All","Contract IV","Interpolation",1976,0.148186616916737
+2022-12-12,"All","Contract IV","Interpolation",1745,1.28096312948354
+2022-12-13,"All","Contract IV","Interpolation",1898,1.26992508447003
+2022-12-14,"All","Contract IV","Interpolation",1840,1.12113545633925
+2022-12-15,"All","Contract IV","Interpolation",1722,0.282385805896581
+2022-12-16,"All","Contract IV","Interpolation",2016,0.434001854283971
+2022-12-19,"All","Contract IV","Interpolation",2024,0.369558490681269
+2022-12-20,"All","Contract IV","Interpolation",2024,0.417302291235335
+2022-12-21,"All","Contract IV","Interpolation",2036,0.471101865282569
+2022-12-22,"All","Contract IV","Interpolation",2129,0.753887411986401
+2022-12-23,"All","Contract IV","Interpolation",2168,0.460391740009811
+2022-12-27,"All","Contract IV","Interpolation",2130,0.427797129555108
+2022-12-28,"All","Contract IV","Interpolation",2068,0.264646013849277
+2022-12-29,"All","Contract IV","Interpolation",2020,0.292582877337734
+2022-12-30,"All","Contract IV","Interpolation",2198,0.149000407778578
+2022-11-01,"Narrow","Contract IV","Interpolation",770,0.175751204184704
+2022-11-02,"Narrow","Contract IV","Interpolation",730,0.445312113666015
+2022-11-03,"Narrow","Contract IV","Interpolation",438,0.576144099260709
+2022-11-04,"Narrow","Contract IV","Interpolation",793,0.126795615532009
+2022-11-07,"Narrow","Contract IV","Interpolation",639,0.0491352148694635
+2022-11-08,"Narrow","Contract IV","Interpolation",719,0.794271312283374
+2022-11-09,"Narrow","Contract IV","Interpolation",702,0.230074665242165
+2022-11-10,"Narrow","Contract IV","Interpolation",545,0.419150105286151
+2022-11-11,"Narrow","Contract IV","Interpolation",522,0.56511572051937
+2022-11-14,"Narrow","Contract IV","Interpolation",378,0.110139129083732
+2022-11-15,"Narrow","Contract IV","Interpolation",639,0.372481711317286
+2022-11-16,"Narrow","Contract IV","Interpolation",398,0.431758767946877
+2022-11-17,"Narrow","Contract IV","Interpolation",639,0.188096438693892
+2022-11-18,"Narrow","Contract IV","Interpolation",692,0.32521770403248
+2022-11-21,"Narrow","Contract IV","Interpolation",860,0.586952951688815
+2022-11-22,"Narrow","Contract IV","Interpolation",700,0.298087228117914
+2022-11-23,"Narrow","Contract IV","Interpolation",662,0.264175862585719
+2022-11-25,"Narrow","Contract IV","Interpolation",589,0.0915321028377393
+2022-11-29,"Narrow","Contract IV","Interpolation",713,0.302032348059841
+2022-11-30,"Narrow","Contract IV","Interpolation",509,0.39566345978732
+2022-12-01,"Narrow","Contract IV","Interpolation",344,0.413273406007752
+2022-12-02,"Narrow","Contract IV","Interpolation",630,0.538610563744016
+2022-12-05,"Narrow","Contract IV","Interpolation",564,0.152630496050935
+2022-12-06,"Narrow","Contract IV","Interpolation",613,0.33926492862222
+2022-12-07,"Narrow","Contract IV","Interpolation",502,0.278588782963384
+2022-12-08,"Narrow","Contract IV","Interpolation",665,0.1117752028285
+2022-12-09,"Narrow","Contract IV","Interpolation",617,0.0906286699771504
+2022-12-12,"Narrow","Contract IV","Interpolation",553,1.03656599455849
+2022-12-13,"Narrow","Contract IV","Interpolation",436,1.22268746705257
+2022-12-14,"Narrow","Contract IV","Interpolation",166,0.903169338305604
+2022-12-15,"Narrow","Contract IV","Interpolation",31,0.0924270199692782
+2022-12-16,"Narrow","Contract IV","Interpolation",306,0.309127001244943
+2022-12-19,"Narrow","Contract IV","Interpolation",437,0.311948295194508
+2022-12-20,"Narrow","Contract IV","Interpolation",581,0.418272801409721
+2022-12-21,"Narrow","Contract IV","Interpolation",634,0.38734532839663
+2022-12-22,"Narrow","Contract IV","Interpolation",595,0.63330456482593
+2022-12-23,"Narrow","Contract IV","Interpolation",410,0.281634347851336
+2022-12-27,"Narrow","Contract IV","Interpolation",557,0.33341622545667
+2022-12-28,"Narrow","Contract IV","Interpolation",644,0.159085652728483
+2022-12-29,"Narrow","Contract IV","Interpolation",555,0.0724427764907765
+2022-12-30,"Narrow","Contract IV","Interpolation",812,0.0650910190886699
+2022-11-01,"Middle","Contract IV","Interpolation",668,0.254040007031392
+2022-11-02,"Middle","Contract IV","Interpolation",534,0.459337641638428
+2022-11-03,"Middle","Contract IV","Interpolation",690,0.667450432597193
+2022-11-04,"Middle","Contract IV","Interpolation",493,0.199189168290711
+2022-11-07,"Middle","Contract IV","Interpolation",625,0.0789596104126984
+2022-11-08,"Middle","Contract IV","Interpolation",673,0.881718176018302
+2022-11-09,"Middle","Contract IV","Interpolation",616,0.263075160211812
+2022-11-10,"Middle","Contract IV","Interpolation",483,0.466487171776923
+2022-11-11,"Middle","Contract IV","Interpolation",614,0.554580488082312
+2022-11-14,"Middle","Contract IV","Interpolation",672,0.121690947952097
+2022-11-15,"Middle","Contract IV","Interpolation",596,0.502706670703923
+2022-11-16,"Middle","Contract IV","Interpolation",651,0.546832935166898
+2022-11-17,"Middle","Contract IV","Interpolation",662,0.341374611309548
+2022-11-18,"Middle","Contract IV","Interpolation",651,0.394008666042099
+2022-11-21,"Middle","Contract IV","Interpolation",553,0.565586412463867
+2022-11-22,"Middle","Contract IV","Interpolation",565,0.296147375799717
+2022-11-23,"Middle","Contract IV","Interpolation",541,0.238541953613238
+2022-11-25,"Middle","Contract IV","Interpolation",524,0.16209584666182
+2022-11-28,"Middle","Contract IV","Interpolation",46,0.49682212905452
+2022-11-29,"Middle","Contract IV","Interpolation",528,0.411784890422078
+2022-11-30,"Middle","Contract IV","Interpolation",457,0.416859099090795
+2022-12-01,"Middle","Contract IV","Interpolation",566,0.408223076448483
+2022-12-02,"Middle","Contract IV","Interpolation",539,0.592900588913251
+2022-12-05,"Middle","Contract IV","Interpolation",558,0.251730335808158
+2022-12-06,"Middle","Contract IV","Interpolation",545,0.409208619994175
+2022-12-07,"Middle","Contract IV","Interpolation",626,0.290665825936133
+2022-12-08,"Middle","Contract IV","Interpolation",587,0.115912045783102
+2022-12-09,"Middle","Contract IV","Interpolation",662,0.112295298379868
+2022-12-12,"Middle","Contract IV","Interpolation",591,1.20194623782262
+2022-12-13,"Middle","Contract IV","Interpolation",687,1.32916285370622
+2022-12-14,"Middle","Contract IV","Interpolation",603,1.04340351296023
+2022-12-15,"Middle","Contract IV","Interpolation",476,0.104613428262331
+2022-12-16,"Middle","Contract IV","Interpolation",631,0.349881454956823
+2022-12-19,"Middle","Contract IV","Interpolation",648,0.307771317454194
+2022-12-20,"Middle","Contract IV","Interpolation",632,0.427374364137533
+2022-12-21,"Middle","Contract IV","Interpolation",622,0.427532408053225
+2022-12-22,"Middle","Contract IV","Interpolation",701,0.703433739895387
+2022-12-23,"Middle","Contract IV","Interpolation",748,0.345061535258043
+2022-12-27,"Middle","Contract IV","Interpolation",696,0.349949645479839
+2022-12-28,"Middle","Contract IV","Interpolation",613,0.168408901835884
+2022-12-29,"Middle","Contract IV","Interpolation",631,0.102365321736724
+2022-12-30,"Middle","Contract IV","Interpolation",578,0.11304703506893
+2022-11-01,"Wide","Contract IV","Interpolation",580,0.241293654656168
+2022-11-02,"Wide","Contract IV","Interpolation",500,0.868053583571428
+2022-11-03,"Wide","Contract IV","Interpolation",753,0.847662078142457
+2022-11-04,"Wide","Contract IV","Interpolation",706,0.608364678099285
+2022-11-07,"Wide","Contract IV","Interpolation",717,0.309241454749729
+2022-11-08,"Wide","Contract IV","Interpolation",693,1.12722245728258
+2022-11-09,"Wide","Contract IV","Interpolation",644,0.493812026089421
+2022-11-10,"Wide","Contract IV","Interpolation",430,0.748934898486527
+2022-11-11,"Wide","Contract IV","Interpolation",682,0.748863040078201
+2022-11-14,"Wide","Contract IV","Interpolation",772,0.304154074965047
+2022-11-15,"Wide","Contract IV","Interpolation",626,0.559818487470109
+2022-11-16,"Wide","Contract IV","Interpolation",847,0.628773145241549
+2022-11-17,"Wide","Contract IV","Interpolation",683,0.414996539426898
+2022-11-18,"Wide","Contract IV","Interpolation",678,0.456643621997472
+2022-11-21,"Wide","Contract IV","Interpolation",545,0.457161290374254
+2022-11-22,"Wide","Contract IV","Interpolation",578,0.570650461361015
+2022-11-23,"Wide","Contract IV","Interpolation",640,0.506038333891369
+2022-11-25,"Wide","Contract IV","Interpolation",644,0.401625640520701
+2022-11-28,"Wide","Contract IV","Interpolation",1503,0.620412684201808
+2022-11-29,"Wide","Contract IV","Interpolation",493,0.354390457033388
+2022-11-30,"Wide","Contract IV","Interpolation",521,0.743048914176035
+2022-12-01,"Wide","Contract IV","Interpolation",853,0.413166373397347
+2022-12-02,"Wide","Contract IV","Interpolation",607,0.575876602713596
+2022-12-05,"Wide","Contract IV","Interpolation",634,0.397422239013615
+2022-12-06,"Wide","Contract IV","Interpolation",639,0.556009257113952
+2022-12-07,"Wide","Contract IV","Interpolation",854,0.245378513670495
+2022-12-08,"Wide","Contract IV","Interpolation",672,0.217401888168462
+2022-12-09,"Wide","Contract IV","Interpolation",697,0.233227228298563
+2022-12-12,"Wide","Contract IV","Interpolation",601,1.58354316040726
+2022-12-13,"Wide","Contract IV","Interpolation",775,1.24398863766843
+2022-12-14,"Wide","Contract IV","Interpolation",1071,1.19868423080343
+2022-12-15,"Wide","Contract IV","Interpolation",1215,0.356878294882301
+2022-12-16,"Wide","Contract IV","Interpolation",1079,0.51860952528061
+2022-12-19,"Wide","Contract IV","Interpolation",939,0.439008696942036
+2022-12-20,"Wide","Contract IV","Interpolation",811,0.408758004570098
+2022-12-21,"Wide","Contract IV","Interpolation",780,0.573924745772746
+2022-12-22,"Wide","Contract IV","Interpolation",833,0.882476629508946
+2022-12-23,"Wide","Contract IV","Interpolation",1010,0.618369486484363
+2022-12-27,"Wide","Contract IV","Interpolation",877,0.549521203100396
+2022-12-28,"Wide","Contract IV","Interpolation",811,0.421211022759266
+2022-12-29,"Wide","Contract IV","Interpolation",834,0.582996586635454
+2022-12-30,"Wide","Contract IV","Interpolation",808,0.259044310058753
+2022-11-01,"All","Local gap","Global shrinkage",2018,0.00890340185151807
+2022-11-02,"All","Local gap","Global shrinkage",1764,0.00951721105172225
+2022-11-03,"All","Local gap","Global shrinkage",1881,0.00889770885294044
+2022-11-04,"All","Local gap","Global shrinkage",1992,0.00929765466798011
+2022-11-07,"All","Local gap","Global shrinkage",1981,0.00925237594609107
+2022-11-08,"All","Local gap","Global shrinkage",2085,0.00865243657036274
+2022-11-09,"All","Local gap","Global shrinkage",1962,0.0092907789007006
+2022-11-10,"All","Local gap","Global shrinkage",1458,0.00843800869749814
+2022-11-11,"All","Local gap","Global shrinkage",1818,0.00951511689454667
+2022-11-14,"All","Local gap","Global shrinkage",1822,0.00996697657902526
+2022-11-15,"All","Local gap","Global shrinkage",1861,0.0102142372934426
+2022-11-16,"All","Local gap","Global shrinkage",1896,0.00972261035362901
+2022-11-17,"All","Local gap","Global shrinkage",1984,0.00920052404516605
+2022-11-18,"All","Local gap","Global shrinkage",2021,0.0102631749113549
+2022-11-21,"All","Local gap","Global shrinkage",1958,0.0108287590163213
+2022-11-22,"All","Local gap","Global shrinkage",1843,0.0101360189565603
+2022-11-23,"All","Local gap","Global shrinkage",1843,0.0106671309011359
+2022-11-25,"All","Local gap","Global shrinkage",1757,0.0199352364406585
+2022-11-28,"All","Local gap","Global shrinkage",1549,0.00935393444890492
+2022-11-29,"All","Local gap","Global shrinkage",1734,0.00886959023186213
+2022-11-30,"All","Local gap","Global shrinkage",1487,0.00940941690573492
+2022-12-01,"All","Local gap","Global shrinkage",1763,0.010590948071019
+2022-12-02,"All","Local gap","Global shrinkage",1776,0.00949642336169833
+2022-12-05,"All","Local gap","Global shrinkage",1756,0.00939050821261756
+2022-12-06,"All","Local gap","Global shrinkage",1797,0.00930498234402091
+2022-12-07,"All","Local gap","Global shrinkage",1982,0.0102136497342999
+2022-12-08,"All","Local gap","Global shrinkage",1924,0.00890438258526518
+2022-12-09,"All","Local gap","Global shrinkage",1976,0.00867965167848902
+2022-12-12,"All","Local gap","Global shrinkage",1745,0.00712058290964676
+2022-12-13,"All","Local gap","Global shrinkage",1898,0.00934362877643951
+2022-12-14,"All","Local gap","Global shrinkage",1840,0.00820003428790412
+2022-12-15,"All","Local gap","Global shrinkage",1722,0.00961261455029672
+2022-12-16,"All","Local gap","Global shrinkage",2016,0.00952088725486369
+2022-12-19,"All","Local gap","Global shrinkage",2024,0.00974548842187405
+2022-12-20,"All","Local gap","Global shrinkage",2024,0.0092164400354476
+2022-12-21,"All","Local gap","Global shrinkage",2036,0.00901353186490303
+2022-12-22,"All","Local gap","Global shrinkage",2129,0.00915117844478465
+2022-12-23,"All","Local gap","Global shrinkage",2168,0.00952466689509751
+2022-12-27,"All","Local gap","Global shrinkage",2130,0.00941728362613393
+2022-12-28,"All","Local gap","Global shrinkage",2068,0.0101482509997792
+2022-12-29,"All","Local gap","Global shrinkage",2020,0.0102117559044476
+2022-12-30,"All","Local gap","Global shrinkage",2198,0.00929027329812527
+2022-11-01,"Narrow","Local gap","Global shrinkage",770,0.00437742949288807
+2022-11-02,"Narrow","Local gap","Global shrinkage",730,0.00507962260056539
+2022-11-03,"Narrow","Local gap","Global shrinkage",438,0.00375249575994805
+2022-11-04,"Narrow","Local gap","Global shrinkage",793,0.00440102503925949
+2022-11-07,"Narrow","Local gap","Global shrinkage",639,0.00425033801823278
+2022-11-08,"Narrow","Local gap","Global shrinkage",719,0.00394284929465526
+2022-11-09,"Narrow","Local gap","Global shrinkage",702,0.00438874634377969
+2022-11-10,"Narrow","Local gap","Global shrinkage",545,0.00521808981214509
+2022-11-11,"Narrow","Local gap","Global shrinkage",522,0.00340869799914872
+2022-11-14,"Narrow","Local gap","Global shrinkage",378,0.00324848055765509
+2022-11-15,"Narrow","Local gap","Global shrinkage",639,0.00462638420647355
+2022-11-16,"Narrow","Local gap","Global shrinkage",398,0.00357448352476687
+2022-11-17,"Narrow","Local gap","Global shrinkage",639,0.00356407335121852
+2022-11-18,"Narrow","Local gap","Global shrinkage",692,0.00431189763739795
+2022-11-21,"Narrow","Local gap","Global shrinkage",860,0.0062001197822075
+2022-11-22,"Narrow","Local gap","Global shrinkage",700,0.00410737344217694
+2022-11-23,"Narrow","Local gap","Global shrinkage",662,0.00385111140843035
+2022-11-25,"Narrow","Local gap","Global shrinkage",589,0.0204041239712184
+2022-11-29,"Narrow","Local gap","Global shrinkage",713,0.00342747822079755
+2022-11-30,"Narrow","Local gap","Global shrinkage",509,0.00433629893660163
+2022-12-01,"Narrow","Local gap","Global shrinkage",344,0.00386295678294575
+2022-12-02,"Narrow","Local gap","Global shrinkage",630,0.00358252787603938
+2022-12-05,"Narrow","Local gap","Global shrinkage",564,0.00404266658837629
+2022-12-06,"Narrow","Local gap","Global shrinkage",613,0.00409699870868659
+2022-12-07,"Narrow","Local gap","Global shrinkage",502,0.00456582195029416
+2022-12-08,"Narrow","Local gap","Global shrinkage",665,0.0035636384174722
+2022-12-09,"Narrow","Local gap","Global shrinkage",617,0.00360478706747966
+2022-12-12,"Narrow","Local gap","Global shrinkage",553,0.0035780739463067
+2022-12-13,"Narrow","Local gap","Global shrinkage",436,0.00396949037425354
+2022-12-14,"Narrow","Local gap","Global shrinkage",166,0.00303615201759401
+2022-12-15,"Narrow","Local gap","Global shrinkage",31,0.00302999139784979
+2022-12-16,"Narrow","Local gap","Global shrinkage",306,0.00349607249714702
+2022-12-19,"Narrow","Local gap","Global shrinkage",437,0.00369304708873646
+2022-12-20,"Narrow","Local gap","Global shrinkage",581,0.00367030207360053
+2022-12-21,"Narrow","Local gap","Global shrinkage",634,0.00397248327802603
+2022-12-22,"Narrow","Local gap","Global shrinkage",595,0.00393052015206078
+2022-12-23,"Narrow","Local gap","Global shrinkage",410,0.00336799243902422
+2022-12-27,"Narrow","Local gap","Global shrinkage",557,0.00345481698156233
+2022-12-28,"Narrow","Local gap","Global shrinkage",644,0.00406691320615208
+2022-12-29,"Narrow","Local gap","Global shrinkage",555,0.00386392446160457
+2022-12-30,"Narrow","Local gap","Global shrinkage",812,0.00360656481937599
+2022-11-01,"Middle","Local gap","Global shrinkage",668,0.00551466105473029
+2022-11-02,"Middle","Local gap","Global shrinkage",534,0.00777198205219664
+2022-11-03,"Middle","Local gap","Global shrinkage",690,0.00522011688060723
+2022-11-04,"Middle","Local gap","Global shrinkage",493,0.00634392830021811
+2022-11-07,"Middle","Local gap","Global shrinkage",625,0.00637189125587312
+2022-11-08,"Middle","Local gap","Global shrinkage",673,0.00535008910115817
+2022-11-09,"Middle","Local gap","Global shrinkage",616,0.00601693578128202
+2022-11-10,"Middle","Local gap","Global shrinkage",483,0.00755113796707093
+2022-11-11,"Middle","Local gap","Global shrinkage",614,0.00496284622563479
+2022-11-14,"Middle","Local gap","Global shrinkage",672,0.00461256292044591
+2022-11-15,"Middle","Local gap","Global shrinkage",596,0.00664007252486504
+2022-11-16,"Middle","Local gap","Global shrinkage",651,0.0048450452027407
+2022-11-17,"Middle","Local gap","Global shrinkage",662,0.00486738830991688
+2022-11-18,"Middle","Local gap","Global shrinkage",651,0.00517881709795577
+2022-11-21,"Middle","Local gap","Global shrinkage",553,0.00728633803494063
+2022-11-22,"Middle","Local gap","Global shrinkage",565,0.00603439489892605
+2022-11-23,"Middle","Local gap","Global shrinkage",541,0.0056277938649767
+2022-11-25,"Middle","Local gap","Global shrinkage",524,0.0194313627983764
+2022-11-28,"Middle","Local gap","Global shrinkage",46,0.00362650662525892
+2022-11-29,"Middle","Local gap","Global shrinkage",528,0.00563577395109091
+2022-11-30,"Middle","Local gap","Global shrinkage",457,0.00637332720454821
+2022-12-01,"Middle","Local gap","Global shrinkage",566,0.0050873215800103
+2022-12-02,"Middle","Local gap","Global shrinkage",539,0.00548941095422808
+2022-12-05,"Middle","Local gap","Global shrinkage",558,0.00631601347499566
+2022-12-06,"Middle","Local gap","Global shrinkage",545,0.00566204431047066
+2022-12-07,"Middle","Local gap","Global shrinkage",626,0.00531619825607495
+2022-12-08,"Middle","Local gap","Global shrinkage",587,0.00536542333969258
+2022-12-09,"Middle","Local gap","Global shrinkage",662,0.00483254487825031
+2022-12-12,"Middle","Local gap","Global shrinkage",591,0.00453021337943873
+2022-12-13,"Middle","Local gap","Global shrinkage",687,0.00527433333016652
+2022-12-14,"Middle","Local gap","Global shrinkage",603,0.00411763525109496
+2022-12-15,"Middle","Local gap","Global shrinkage",476,0.00424176345076479
+2022-12-16,"Middle","Local gap","Global shrinkage",631,0.00507741022981254
+2022-12-19,"Middle","Local gap","Global shrinkage",648,0.00526891407382919
+2022-12-20,"Middle","Local gap","Global shrinkage",632,0.00520149747086596
+2022-12-21,"Middle","Local gap","Global shrinkage",622,0.00589961806378229
+2022-12-22,"Middle","Local gap","Global shrinkage",701,0.00549273072625588
+2022-12-23,"Middle","Local gap","Global shrinkage",748,0.0048927675324676
+2022-12-27,"Middle","Local gap","Global shrinkage",696,0.00518260610953546
+2022-12-28,"Middle","Local gap","Global shrinkage",613,0.00589213039177599
+2022-12-29,"Middle","Local gap","Global shrinkage",631,0.00536202553014861
+2022-12-30,"Middle","Local gap","Global shrinkage",578,0.00565338469270039
+2022-11-01,"Wide","Local gap","Global shrinkage",580,0.0188149149004824
+2022-11-02,"Wide","Local gap","Global shrinkage",500,0.0178599947619046
+2022-11-03,"Wide","Local gap","Global shrinkage",753,0.0152604469613609
+2022-11-04,"Wide","Local gap","Global shrinkage",706,0.0168602812896262
+2022-11-07,"Wide","Local gap","Global shrinkage",717,0.0162211418697838
+2022-11-08,"Wide","Local gap","Global shrinkage",693,0.0167457599441122
+2022-11-09,"Wide","Local gap","Global shrinkage",644,0.0177658009760427
+2022-11-10,"Wide","Local gap","Global shrinkage",430,0.0135152513842743
+2022-11-11,"Wide","Local gap","Global shrinkage",682,0.0182873234254992
+2022-11-14,"Wide","Local gap","Global shrinkage",772,0.0179174396290813
+2022-11-15,"Wide","Local gap","Global shrinkage",626,0.019321010974985
+2022-11-16,"Wide","Local gap","Global shrinkage",847,0.016360449068051
+2022-11-17,"Wide","Local gap","Global shrinkage",683,0.0186737712635664
+2022-11-18,"Wide","Local gap","Global shrinkage",678,0.0212192233038344
+2022-11-21,"Wide","Local gap","Global shrinkage",545,0.021727086620067
+2022-11-22,"Wide","Local gap","Global shrinkage",578,0.0214465197396602
+2022-11-23,"Wide","Local gap","Global shrinkage",640,0.0219772656522816
+2022-11-25,"Wide","Local gap","Global shrinkage",644,0.0199163777963357
+2022-11-28,"Wide","Local gap","Global shrinkage",1503,0.00952922498775237
+2022-11-29,"Wide","Local gap","Global shrinkage",493,0.0202036284877166
+2022-11-30,"Wide","Local gap","Global shrinkage",521,0.0170288219723974
+2022-12-01,"Wide","Local gap","Global shrinkage",853,0.0169561082081914
+2022-12-02,"Wide","Local gap","Global shrinkage",607,0.0191925252457043
+2022-12-05,"Wide","Local gap","Global shrinkage",634,0.0168538374549915
+2022-12-06,"Wide","Local gap","Global shrinkage",639,0.0174081047176435
+2022-12-07,"Wide","Local gap","Global shrinkage",854,0.0171235023958217
+2022-12-08,"Wide","Local gap","Global shrinkage",672,0.0172808170327852
+2022-12-09,"Wide","Local gap","Global shrinkage",697,0.0168259589478589
+2022-12-12,"Wide","Local gap","Global shrinkage",601,0.0129274312442225
+2022-12-13,"Wide","Local gap","Global shrinkage",775,0.0159742485376558
+2022-12-14,"Wide","Local gap","Global shrinkage",1071,0.0112989055073882
+2022-12-15,"Wide","Local gap","Global shrinkage",1215,0.0118847021561429
+2022-12-16,"Wide","Local gap","Global shrinkage",1079,0.013828048810627
+2022-12-19,"Wide","Local gap","Global shrinkage",939,0.0156514916594824
+2022-12-20,"Wide","Local gap","Global shrinkage",811,0.0163184743839664
+2022-12-21,"Wide","Local gap","Global shrinkage",780,0.0155941462089762
+2022-12-22,"Wide","Local gap","Global shrinkage",833,0.0159589377903541
+2022-12-23,"Wide","Local gap","Global shrinkage",1010,0.0154542681329561
+2022-12-27,"Wide","Local gap","Global shrinkage",877,0.0165648656929286
+2022-12-28,"Wide","Local gap","Global shrinkage",811,0.0181943465260452
+2022-12-29,"Wide","Local gap","Global shrinkage",834,0.0181053126394122
+2022-12-30,"Wide","Local gap","Global shrinkage",808,0.0176037546083728
+2022-11-01,"All","Contract IV","Global shrinkage",2018,0.220290279564225
+2022-11-02,"All","Contract IV","Global shrinkage",1764,0.569160447694633
+2022-11-03,"All","Contract IV","Global shrinkage",1881,0.718197431897927
+2022-11-04,"All","Contract IV","Global shrinkage",1992,0.315459739804584
+2022-11-07,"All","Contract IV","Global shrinkage",1981,0.152742318408211
+2022-11-08,"All","Contract IV","Global shrinkage",2085,0.933463857010392
+2022-11-09,"All","Contract IV","Global shrinkage",1962,0.326808630547061
+2022-11-10,"All","Contract IV","Global shrinkage",1458,0.532090750937357
+2022-11-11,"All","Contract IV","Global shrinkage",1818,0.630322679904657
+2022-11-14,"All","Contract IV","Global shrinkage",1822,0.196410659220637
+2022-11-15,"All","Contract IV","Global shrinkage",1861,0.477023765953337
+2022-11-16,"All","Contract IV","Global shrinkage",1896,0.558752507881394
+2022-11-17,"All","Contract IV","Global shrinkage",1984,0.316907425851989
+2022-11-18,"All","Contract IV","Global shrinkage",2021,0.390874166025958
+2022-11-21,"All","Contract IV","Global shrinkage",1958,0.544291021119024
+2022-11-22,"All","Contract IV","Global shrinkage",1843,0.382631990606554
+2022-11-23,"All","Contract IV","Global shrinkage",1843,0.340294597594502
+2022-11-25,"All","Contract IV","Global shrinkage",1757,0.226085578578682
+2022-11-28,"All","Contract IV","Global shrinkage",1549,0.617062397111126
+2022-11-29,"All","Contract IV","Global shrinkage",1734,0.349776196405229
+2022-11-30,"All","Contract IV","Global shrinkage",1487,0.524072547831635
+2022-12-01,"All","Contract IV","Global shrinkage",1763,0.411008749139724
+2022-12-02,"All","Contract IV","Global shrinkage",1776,0.567433229257492
+2022-12-05,"All","Contract IV","Global shrinkage",1756,0.272803611855457
+2022-12-06,"All","Contract IV","Global shrinkage",1797,0.437789876531982
+2022-12-07,"All","Contract IV","Global shrinkage",1982,0.268473498727005
+2022-12-08,"All","Contract IV","Global shrinkage",1924,0.149820915627893
+2022-12-09,"All","Contract IV","Global shrinkage",1976,0.148160620558237
+2022-12-12,"All","Contract IV","Global shrinkage",1745,1.28141232504124
+2022-12-13,"All","Contract IV","Global shrinkage",1898,1.26932062416874
+2022-12-14,"All","Contract IV","Global shrinkage",1840,1.12081140941193
+2022-12-15,"All","Contract IV","Global shrinkage",1722,0.282428704130829
+2022-12-16,"All","Contract IV","Global shrinkage",2016,0.433786242122345
+2022-12-19,"All","Contract IV","Global shrinkage",2024,0.369378278417325
+2022-12-20,"All","Contract IV","Global shrinkage",2024,0.416836430566535
+2022-12-21,"All","Contract IV","Global shrinkage",2036,0.470877338939519
+2022-12-22,"All","Contract IV","Global shrinkage",2129,0.75438716209488
+2022-12-23,"All","Contract IV","Global shrinkage",2168,0.459910434301968
+2022-12-27,"All","Contract IV","Global shrinkage",2130,0.428270910892019
+2022-12-28,"All","Contract IV","Global shrinkage",2068,0.26450922996995
+2022-12-29,"All","Contract IV","Global shrinkage",2020,0.292570531023102
+2022-12-30,"All","Contract IV","Global shrinkage",2198,0.148988338530366
+2022-11-01,"Narrow","Contract IV","Global shrinkage",770,0.175722045281385
+2022-11-02,"Narrow","Contract IV","Global shrinkage",730,0.445307063150685
+2022-11-03,"Narrow","Contract IV","Global shrinkage",438,0.576108769406393
+2022-11-04,"Narrow","Contract IV","Global shrinkage",793,0.126809149329359
+2022-11-07,"Narrow","Contract IV","Global shrinkage",639,0.0490926227438704
+2022-11-08,"Narrow","Contract IV","Global shrinkage",719,0.794343729856282
+2022-11-09,"Narrow","Contract IV","Global shrinkage",702,0.230046764387464
+2022-11-10,"Narrow","Contract IV","Global shrinkage",545,0.419161259082569
+2022-11-11,"Narrow","Contract IV","Global shrinkage",522,0.565104377650064
+2022-11-14,"Narrow","Contract IV","Global shrinkage",378,0.110164995414462
+2022-11-15,"Narrow","Contract IV","Global shrinkage",639,0.372515060041732
+2022-11-16,"Narrow","Contract IV","Global shrinkage",398,0.431692802261307
+2022-11-17,"Narrow","Contract IV","Global shrinkage",639,0.188061077360459
+2022-11-18,"Narrow","Contract IV","Global shrinkage",692,0.325215472543353
+2022-11-21,"Narrow","Contract IV","Global shrinkage",860,0.586940944534884
+2022-11-22,"Narrow","Contract IV","Global shrinkage",700,0.298130117333333
+2022-11-23,"Narrow","Contract IV","Global shrinkage",662,0.264181078046324
+2022-11-25,"Narrow","Contract IV","Global shrinkage",589,0.0914867219015278
+2022-11-29,"Narrow","Contract IV","Global shrinkage",713,0.302006622580645
+2022-11-30,"Narrow","Contract IV","Global shrinkage",509,0.395642744335298
+2022-12-01,"Narrow","Contract IV","Global shrinkage",344,0.413272544767442
+2022-12-02,"Narrow","Contract IV","Global shrinkage",630,0.538582054497355
+2022-12-05,"Narrow","Contract IV","Global shrinkage",564,0.152587829448743
+2022-12-06,"Narrow","Contract IV","Global shrinkage",613,0.339226194202535
+2022-12-07,"Narrow","Contract IV","Global shrinkage",502,0.278550832669322
+2022-12-08,"Narrow","Contract IV","Global shrinkage",665,0.111791128270677
+2022-12-09,"Narrow","Contract IV","Global shrinkage",617,0.0906269871568193
+2022-12-12,"Narrow","Contract IV","Global shrinkage",553,1.03652207557379
+2022-12-13,"Narrow","Contract IV","Global shrinkage",436,1.22272514204893
+2022-12-14,"Narrow","Contract IV","Global shrinkage",166,0.903148316465864
+2022-12-15,"Narrow","Contract IV","Global shrinkage",31,0.0925176645161291
+2022-12-16,"Narrow","Contract IV","Global shrinkage",306,0.309116563398693
+2022-12-19,"Narrow","Contract IV","Global shrinkage",437,0.311940348283753
+2022-12-20,"Narrow","Contract IV","Global shrinkage",581,0.418291142857143
+2022-12-21,"Narrow","Contract IV","Global shrinkage",634,0.387346101089762
+2022-12-22,"Narrow","Contract IV","Global shrinkage",595,0.633300957142857
+2022-12-23,"Narrow","Contract IV","Global shrinkage",410,0.281698315609756
+2022-12-27,"Narrow","Contract IV","Global shrinkage",557,0.333398002812687
+2022-12-28,"Narrow","Contract IV","Global shrinkage",644,0.159082556987578
+2022-12-29,"Narrow","Contract IV","Global shrinkage",555,0.0724575106306306
+2022-12-30,"Narrow","Contract IV","Global shrinkage",812,0.0651029831280788
+2022-11-01,"Middle","Contract IV","Global shrinkage",668,0.253936983151878
+2022-11-02,"Middle","Contract IV","Global shrinkage",534,0.45920557403246
+2022-11-03,"Middle","Contract IV","Global shrinkage",690,0.667400183671497
+2022-11-04,"Middle","Contract IV","Global shrinkage",493,0.199250510289146
+2022-11-07,"Middle","Contract IV","Global shrinkage",625,0.0790324407466667
+2022-11-08,"Middle","Contract IV","Global shrinkage",673,0.881743416443784
+2022-11-09,"Middle","Contract IV","Global shrinkage",616,0.263021835876623
+2022-11-10,"Middle","Contract IV","Global shrinkage",483,0.466605381642512
+2022-11-11,"Middle","Contract IV","Global shrinkage",614,0.554518098588491
+2022-11-14,"Middle","Contract IV","Global shrinkage",672,0.121698027232143
+2022-11-15,"Middle","Contract IV","Global shrinkage",596,0.502874596679886
+2022-11-16,"Middle","Contract IV","Global shrinkage",651,0.546714854480287
+2022-11-17,"Middle","Contract IV","Global shrinkage",662,0.341277477125398
+2022-11-18,"Middle","Contract IV","Global shrinkage",651,0.393863132009926
+2022-11-21,"Middle","Contract IV","Global shrinkage",553,0.565462582853012
+2022-11-22,"Middle","Contract IV","Global shrinkage",565,0.295950585052293
+2022-11-23,"Middle","Contract IV","Global shrinkage",541,0.238472187430684
+2022-11-25,"Middle","Contract IV","Global shrinkage",524,0.162083045547074
+2022-11-28,"Middle","Contract IV","Global shrinkage",46,0.497131979710145
+2022-11-29,"Middle","Contract IV","Global shrinkage",528,0.411666126136364
+2022-11-30,"Middle","Contract IV","Global shrinkage",457,0.416924566649834
+2022-12-01,"Middle","Contract IV","Global shrinkage",566,0.408162253474676
+2022-12-02,"Middle","Contract IV","Global shrinkage",539,0.592824561477484
+2022-12-05,"Middle","Contract IV","Global shrinkage",558,0.25173220609319
+2022-12-06,"Middle","Contract IV","Global shrinkage",545,0.409253860978593
+2022-12-07,"Middle","Contract IV","Global shrinkage",626,0.290636993466863
+2022-12-08,"Middle","Contract IV","Global shrinkage",587,0.115834377401588
+2022-12-09,"Middle","Contract IV","Global shrinkage",662,0.112322588403439
+2022-12-12,"Middle","Contract IV","Global shrinkage",591,1.20202847767286
+2022-12-13,"Middle","Contract IV","Global shrinkage",687,1.32913344340143
+2022-12-14,"Middle","Contract IV","Global shrinkage",603,1.04340958438576
+2022-12-15,"Middle","Contract IV","Global shrinkage",476,0.104622775538677
+2022-12-16,"Middle","Contract IV","Global shrinkage",631,0.34986342691809
+2022-12-19,"Middle","Contract IV","Global shrinkage",648,0.307707017772634
+2022-12-20,"Middle","Contract IV","Global shrinkage",632,0.427320592457806
+2022-12-21,"Middle","Contract IV","Global shrinkage",622,0.427423094147346
+2022-12-22,"Middle","Contract IV","Global shrinkage",701,0.703528906419401
+2022-12-23,"Middle","Contract IV","Global shrinkage",748,0.345012309937611
+2022-12-27,"Middle","Contract IV","Global shrinkage",696,0.349969380363985
+2022-12-28,"Middle","Contract IV","Global shrinkage",613,0.168381148015226
+2022-12-29,"Middle","Contract IV","Global shrinkage",631,0.102363567564712
+2022-12-30,"Middle","Contract IV","Global shrinkage",578,0.113081411188005
+2022-11-01,"Wide","Contract IV","Global shrinkage",580,0.240706731980146
+2022-11-02,"Wide","Contract IV","Global shrinkage",500,0.8674181942
+2022-11-03,"Wide","Contract IV","Global shrinkage",753,0.847393893315626
+2022-11-04,"Wide","Contract IV","Global shrinkage",706,0.608506578895184
+2022-11-07,"Wide","Contract IV","Global shrinkage",717,0.30936830037192
+2022-11-08,"Wide","Contract IV","Global shrinkage",693,1.12803128547379
+2022-11-09,"Wide","Contract IV","Global shrinkage",644,0.493298530486542
+2022-11-10,"Wide","Contract IV","Global shrinkage",430,0.748779137984496
+2022-11-11,"Wide","Contract IV","Global shrinkage",682,0.748486853958944
+2022-11-14,"Wide","Contract IV","Global shrinkage",772,0.303674583592401
+2022-11-15,"Wide","Contract IV","Global shrinkage",626,0.559090807430163
+2022-11-16,"Wide","Contract IV","Global shrinkage",847,0.62770914920479
+2022-11-17,"Wide","Contract IV","Global shrinkage",683,0.413832525036603
+2022-11-18,"Wide","Contract IV","Global shrinkage",678,0.455018707374631
+2022-11-21,"Wide","Contract IV","Global shrinkage",545,0.455507887584097
+2022-11-22,"Wide","Contract IV","Global shrinkage",578,0.569701723183391
+2022-11-23,"Wide","Contract IV","Global shrinkage",640,0.50509627546875
+2022-11-25,"Wide","Contract IV","Global shrinkage",644,0.401265786484594
+2022-11-28,"Wide","Contract IV","Global shrinkage",1503,0.620732922194589
+2022-11-29,"Wide","Contract IV","Global shrinkage",493,0.352579083299526
+2022-11-30,"Wide","Contract IV","Global shrinkage",521,0.7435301243762
+2022-12-01,"Wide","Contract IV","Global shrinkage",853,0.411984564908167
+2022-12-02,"Wide","Contract IV","Global shrinkage",607,0.574830777910392
+2022-12-05,"Wide","Contract IV","Global shrinkage",634,0.398291854273014
+2022-12-06,"Wide","Contract IV","Global shrinkage",639,0.556681372219851
+2022-12-07,"Wide","Contract IV","Global shrinkage",854,0.246303511202186
+2022-12-08,"Wide","Contract IV","Global shrinkage",672,0.217142205109127
+2022-12-09,"Wide","Contract IV","Global shrinkage",697,0.233129098456589
+2022-12-12,"Wide","Contract IV","Global shrinkage",601,1.58480693693844
+2022-12-13,"Wide","Contract IV","Global shrinkage",775,1.24251317048019
+2022-12-14,"Wide","Contract IV","Global shrinkage",1071,1.19812735144725
+2022-12-15,"Wide","Contract IV","Global shrinkage",1215,0.356933119141462
+2022-12-16,"Wide","Contract IV","Global shrinkage",1079,0.518220179178251
+2022-12-19,"Wide","Contract IV","Global shrinkage",939,0.438668323535676
+2022-12-20,"Wide","Contract IV","Global shrinkage",811,0.4076241270448
+2022-12-21,"Wide","Contract IV","Global shrinkage",780,0.573425217218337
+2022-12-22,"Wide","Contract IV","Global shrinkage",833,0.883676392797119
+2022-12-23,"Wide","Contract IV","Global shrinkage",1010,0.617346835973597
+2022-12-27,"Wide","Contract IV","Global shrinkage",877,0.550667803762828
+2022-12-28,"Wide","Contract IV","Global shrinkage",811,0.42088566848893
+2022-12-29,"Wide","Contract IV","Global shrinkage",834,0.582958205195843
+2022-12-30,"Wide","Contract IV","Global shrinkage",808,0.258974864013709
+2022-11-01,"All","Local gap","Spread shrinkage",2018,0.00887399412122349
+2022-11-02,"All","Local gap","Spread shrinkage",1764,0.00943483437360421
+2022-11-03,"All","Local gap","Spread shrinkage",1881,0.00889275523760039
+2022-11-04,"All","Local gap","Spread shrinkage",1992,0.00922122248236372
+2022-11-07,"All","Local gap","Spread shrinkage",1981,0.00922321232130391
+2022-11-08,"All","Local gap","Spread shrinkage",2085,0.00866417037870537
+2022-11-09,"All","Local gap","Spread shrinkage",1962,0.00929842621820583
+2022-11-10,"All","Local gap","Spread shrinkage",1458,0.00839055157829559
+2022-11-11,"All","Local gap","Spread shrinkage",1818,0.00936118460539683
+2022-11-14,"All","Local gap","Spread shrinkage",1822,0.00987083078252029
+2022-11-15,"All","Local gap","Spread shrinkage",1861,0.0100936085647738
+2022-11-16,"All","Local gap","Spread shrinkage",1896,0.00947273630717932
+2022-11-17,"All","Local gap","Spread shrinkage",1984,0.00900550145698901
+2022-11-18,"All","Local gap","Spread shrinkage",2021,0.010051803155566
+2022-11-21,"All","Local gap","Spread shrinkage",1958,0.0106590319810671
+2022-11-22,"All","Local gap","Spread shrinkage",1843,0.00986371510370392
+2022-11-23,"All","Local gap","Spread shrinkage",1843,0.010539857694345
+2022-11-25,"All","Local gap","Spread shrinkage",1757,0.0198985285793574
+2022-11-28,"All","Local gap","Spread shrinkage",1549,0.0106696178549718
+2022-11-29,"All","Local gap","Spread shrinkage",1734,0.00855888208419101
+2022-11-30,"All","Local gap","Spread shrinkage",1487,0.00919901956305881
+2022-12-01,"All","Local gap","Spread shrinkage",1763,0.0103585112791778
+2022-12-02,"All","Local gap","Spread shrinkage",1776,0.00945276303109572
+2022-12-05,"All","Local gap","Spread shrinkage",1756,0.00935307444931827
+2022-12-06,"All","Local gap","Spread shrinkage",1797,0.00913745975601765
+2022-12-07,"All","Local gap","Spread shrinkage",1982,0.010089777854903
+2022-12-08,"All","Local gap","Spread shrinkage",1924,0.00882512419881467
+2022-12-09,"All","Local gap","Spread shrinkage",1976,0.00870030160004238
+2022-12-12,"All","Local gap","Spread shrinkage",1745,0.00695915590447176
+2022-12-13,"All","Local gap","Spread shrinkage",1898,0.00905473841414097
+2022-12-14,"All","Local gap","Spread shrinkage",1840,0.00819019228327747
+2022-12-15,"All","Local gap","Spread shrinkage",1722,0.00963684877441497
+2022-12-16,"All","Local gap","Spread shrinkage",2016,0.00933401324186066
+2022-12-19,"All","Local gap","Spread shrinkage",2024,0.00957148120114183
+2022-12-20,"All","Local gap","Spread shrinkage",2024,0.00910389753603182
+2022-12-21,"All","Local gap","Spread shrinkage",2036,0.00894608796028853
+2022-12-22,"All","Local gap","Spread shrinkage",2129,0.00900200681427164
+2022-12-23,"All","Local gap","Spread shrinkage",2168,0.00938851441248449
+2022-12-27,"All","Local gap","Spread shrinkage",2130,0.00931808752588053
+2022-12-28,"All","Local gap","Spread shrinkage",2068,0.00990854627361992
+2022-12-29,"All","Local gap","Spread shrinkage",2020,0.010074874463079
+2022-12-30,"All","Local gap","Spread shrinkage",2198,0.00912779300677038
+2022-11-01,"Narrow","Local gap","Spread shrinkage",770,0.00435531160290955
+2022-11-02,"Narrow","Local gap","Spread shrinkage",730,0.00505467372021869
+2022-11-03,"Narrow","Local gap","Spread shrinkage",438,0.00370469710030153
+2022-11-04,"Narrow","Local gap","Spread shrinkage",793,0.00434359410469838
+2022-11-07,"Narrow","Local gap","Spread shrinkage",639,0.00421395929545516
+2022-11-08,"Narrow","Local gap","Spread shrinkage",719,0.00389822904465442
+2022-11-09,"Narrow","Local gap","Spread shrinkage",702,0.00440655765354576
+2022-11-10,"Narrow","Local gap","Spread shrinkage",545,0.00525081961763294
+2022-11-11,"Narrow","Local gap","Spread shrinkage",522,0.00343440790914085
+2022-11-14,"Narrow","Local gap","Spread shrinkage",378,0.00324973104056424
+2022-11-15,"Narrow","Local gap","Spread shrinkage",639,0.00463199901259418
+2022-11-16,"Narrow","Local gap","Spread shrinkage",398,0.00352057964567755
+2022-11-17,"Narrow","Local gap","Spread shrinkage",639,0.00353384684917271
+2022-11-18,"Narrow","Local gap","Spread shrinkage",692,0.0042918259522499
+2022-11-21,"Narrow","Local gap","Spread shrinkage",860,0.00615126394755579
+2022-11-22,"Narrow","Local gap","Spread shrinkage",700,0.00404144267573698
+2022-11-23,"Narrow","Local gap","Spread shrinkage",662,0.00383080777859971
+2022-11-25,"Narrow","Local gap","Spread shrinkage",589,0.0203814242518739
+2022-11-29,"Narrow","Local gap","Spread shrinkage",713,0.00340379519563795
+2022-11-30,"Narrow","Local gap","Spread shrinkage",509,0.00432445577117564
+2022-12-01,"Narrow","Local gap","Spread shrinkage",344,0.00382126446566992
+2022-12-02,"Narrow","Local gap","Spread shrinkage",630,0.00356520606665957
+2022-12-05,"Narrow","Local gap","Spread shrinkage",564,0.00406717768846748
+2022-12-06,"Narrow","Local gap","Spread shrinkage",613,0.00405569660225317
+2022-12-07,"Narrow","Local gap","Spread shrinkage",502,0.00456065716724949
+2022-12-08,"Narrow","Local gap","Spread shrinkage",665,0.00350306806557196
+2022-12-09,"Narrow","Local gap","Spread shrinkage",617,0.00357564648210354
+2022-12-12,"Narrow","Local gap","Spread shrinkage",553,0.00359740956208588
+2022-12-13,"Narrow","Local gap","Spread shrinkage",436,0.00395177511233838
+2022-12-14,"Narrow","Local gap","Spread shrinkage",166,0.00305691007567661
+2022-12-15,"Narrow","Local gap","Spread shrinkage",31,0.00310213232389758
+2022-12-16,"Narrow","Local gap","Spread shrinkage",306,0.00347349090006369
+2022-12-19,"Narrow","Local gap","Spread shrinkage",437,0.00365109434818949
+2022-12-20,"Narrow","Local gap","Spread shrinkage",581,0.00366183016614559
+2022-12-21,"Narrow","Local gap","Spread shrinkage",634,0.00393570726498243
+2022-12-22,"Narrow","Local gap","Spread shrinkage",595,0.00393887723375059
+2022-12-23,"Narrow","Local gap","Spread shrinkage",410,0.00335185584868078
+2022-12-27,"Narrow","Local gap","Spread shrinkage",557,0.00345766882533993
+2022-12-28,"Narrow","Local gap","Spread shrinkage",644,0.00406620378850305
+2022-12-29,"Narrow","Local gap","Spread shrinkage",555,0.00387382635288358
+2022-12-30,"Narrow","Local gap","Spread shrinkage",812,0.00356843070565659
+2022-11-01,"Middle","Local gap","Spread shrinkage",668,0.00550574208845406
+2022-11-02,"Middle","Local gap","Spread shrinkage",534,0.00771578771999832
+2022-11-03,"Middle","Local gap","Spread shrinkage",690,0.00514619295646304
+2022-11-04,"Middle","Local gap","Spread shrinkage",493,0.00632932505449042
+2022-11-07,"Middle","Local gap","Spread shrinkage",625,0.0063234509649786
+2022-11-08,"Middle","Local gap","Spread shrinkage",673,0.00527394219671237
+2022-11-09,"Middle","Local gap","Spread shrinkage",616,0.006068680443588
+2022-11-10,"Middle","Local gap","Spread shrinkage",483,0.00749910159585641
+2022-11-11,"Middle","Local gap","Spread shrinkage",614,0.00495746990622782
+2022-11-14,"Middle","Local gap","Spread shrinkage",672,0.00463382429931302
+2022-11-15,"Middle","Local gap","Spread shrinkage",596,0.00667121244321465
+2022-11-16,"Middle","Local gap","Spread shrinkage",651,0.00475444080932123
+2022-11-17,"Middle","Local gap","Spread shrinkage",662,0.00488143927050778
+2022-11-18,"Middle","Local gap","Spread shrinkage",651,0.00517253645297314
+2022-11-21,"Middle","Local gap","Spread shrinkage",553,0.00726079967766485
+2022-11-22,"Middle","Local gap","Spread shrinkage",565,0.00593771148155006
+2022-11-23,"Middle","Local gap","Spread shrinkage",541,0.00558047725929549
+2022-11-25,"Middle","Local gap","Spread shrinkage",524,0.0194434833990142
+2022-11-28,"Middle","Local gap","Spread shrinkage",46,0.00339117196314837
+2022-11-29,"Middle","Local gap","Spread shrinkage",528,0.00564057885867977
+2022-11-30,"Middle","Local gap","Spread shrinkage",457,0.00638787724531404
+2022-12-01,"Middle","Local gap","Spread shrinkage",566,0.00509049449154111
+2022-12-02,"Middle","Local gap","Spread shrinkage",539,0.00551790051225979
+2022-12-05,"Middle","Local gap","Spread shrinkage",558,0.00630193076991835
+2022-12-06,"Middle","Local gap","Spread shrinkage",545,0.00559916522140628
+2022-12-07,"Middle","Local gap","Spread shrinkage",626,0.0053261845846152
+2022-12-08,"Middle","Local gap","Spread shrinkage",587,0.00539872625757055
+2022-12-09,"Middle","Local gap","Spread shrinkage",662,0.00478860166347279
+2022-12-12,"Middle","Local gap","Spread shrinkage",591,0.00457460558068269
+2022-12-13,"Middle","Local gap","Spread shrinkage",687,0.00528387603084391
+2022-12-14,"Middle","Local gap","Spread shrinkage",603,0.00407457948449885
+2022-12-15,"Middle","Local gap","Spread shrinkage",476,0.00423119940563719
+2022-12-16,"Middle","Local gap","Spread shrinkage",631,0.00502571272034336
+2022-12-19,"Middle","Local gap","Spread shrinkage",648,0.00516468347599935
+2022-12-20,"Middle","Local gap","Spread shrinkage",632,0.00519972516183574
+2022-12-21,"Middle","Local gap","Spread shrinkage",622,0.00587112654552839
+2022-12-22,"Middle","Local gap","Spread shrinkage",701,0.00547270872834694
+2022-12-23,"Middle","Local gap","Spread shrinkage",748,0.00486055909948153
+2022-12-27,"Middle","Local gap","Spread shrinkage",696,0.00519348521994725
+2022-12-28,"Middle","Local gap","Spread shrinkage",613,0.00586959735667564
+2022-12-29,"Middle","Local gap","Spread shrinkage",631,0.0053452835505276
+2022-12-30,"Middle","Local gap","Spread shrinkage",578,0.00564991028982381
+2022-11-01,"Wide","Local gap","Spread shrinkage",580,0.0187522318746575
+2022-11-02,"Wide","Local gap","Spread shrinkage",500,0.0176658107535982
+2022-11-03,"Wide","Local gap","Spread shrinkage",753,0.015343615049183
+2022-11-04,"Wide","Local gap","Spread shrinkage",706,0.0167193311727747
+2022-11-07,"Wide","Local gap","Spread shrinkage",717,0.0162152116674973
+2022-11-08,"Wide","Local gap","Spread shrinkage",693,0.0169013065773546
+2022-11-09,"Wide","Local gap","Spread shrinkage",644,0.0177201888417399
+2022-11-10,"Wide","Local gap","Spread shrinkage",430,0.0133713056715032
+2022-11-11,"Wide","Local gap","Spread shrinkage",682,0.017862149797091
+2022-11-14,"Wide","Local gap","Spread shrinkage",772,0.0176714059887051
+2022-11-15,"Wide","Local gap","Spread shrinkage",626,0.0189270216515024
+2022-11-16,"Wide","Local gap","Spread shrinkage",847,0.0158960760006661
+2022-11-17,"Wide","Local gap","Spread shrinkage",683,0.0181219238022968
+2022-11-18,"Wide","Local gap","Spread shrinkage",678,0.0206156775627676
+2022-11-21,"Wide","Local gap","Spread shrinkage",545,0.0212203218390509
+2022-11-22,"Wide","Local gap","Spread shrinkage",578,0.0207526125882952
+2022-11-23,"Wide","Local gap","Spread shrinkage",640,0.0216717574749467
+2022-11-25,"Wide","Local gap","Spread shrinkage",644,0.019827128149835
+2022-11-28,"Wide","Local gap","Spread shrinkage",1503,0.0108923780086803
+2022-11-29,"Wide","Local gap","Spread shrinkage",493,0.0191398984221388
+2022-11-30,"Wide","Local gap","Spread shrinkage",521,0.0164271289858571
+2022-12-01,"Wide","Local gap","Spread shrinkage",853,0.0164904109341005
+2022-12-02,"Wide","Local gap","Spread shrinkage",607,0.0190574611946004
+2022-12-05,"Wide","Local gap","Spread shrinkage",634,0.0167407462887899
+2022-12-06,"Wide","Local gap","Spread shrinkage",639,0.0170302474471301
+2022-12-07,"Wide","Local gap","Spread shrinkage",854,0.0168317309841796
+2022-12-08,"Wide","Local gap","Spread shrinkage",672,0.0170847416394645
+2022-12-09,"Wide","Local gap","Spread shrinkage",697,0.0169520341190916
+2022-12-12,"Wide","Local gap","Spread shrinkage",601,0.0123972839721901
+2022-12-13,"Wide","Local gap","Spread shrinkage",775,0.0152682538424133
+2022-12-14,"Wide","Local gap","Spread shrinkage",1071,0.0113030208212095
+2022-12-15,"Wide","Local gap","Spread shrinkage",1215,0.0119213469715378
+2022-12-16,"Wide","Local gap","Spread shrinkage",1079,0.0135155308189388
+2022-12-19,"Wide","Local gap","Spread shrinkage",939,0.0153678752167249
+2022-12-20,"Wide","Local gap","Spread shrinkage",811,0.0160450542344237
+2022-12-21,"Wide","Local gap","Spread shrinkage",780,0.0154707127818332
+2022-12-22,"Wide","Local gap","Spread shrinkage",833,0.0155885615065204
+2022-12-23,"Wide","Local gap","Spread shrinkage",1010,0.0151924159820743
+2022-12-27,"Wide","Local gap","Spread shrinkage",877,0.0163134996366339
+2022-12-28,"Wide","Local gap","Spread shrinkage",811,0.0176007093395905
+2022-12-29,"Wide","Local gap","Spread shrinkage",834,0.0177798547592162
+2022-12-30,"Wide","Local gap","Spread shrinkage",808,0.0172025682529332
+2022-11-01,"All","Contract IV","Spread shrinkage",2018,0.220186959383426
+2022-11-02,"All","Contract IV","Spread shrinkage",1764,0.569038971741208
+2022-11-03,"All","Contract IV","Spread shrinkage",1881,0.71812993476495
+2022-11-04,"All","Contract IV","Spread shrinkage",1992,0.315488241596624
+2022-11-07,"All","Contract IV","Spread shrinkage",1981,0.152778887658415
+2022-11-08,"All","Contract IV","Spread shrinkage",2085,0.933652818191522
+2022-11-09,"All","Contract IV","Spread shrinkage",1962,0.326692490323964
+2022-11-10,"All","Contract IV","Spread shrinkage",1458,0.532033790580007
+2022-11-11,"All","Contract IV","Spread shrinkage",1818,0.630224512901545
+2022-11-14,"All","Contract IV","Spread shrinkage",1822,0.196245918135276
+2022-11-15,"All","Contract IV","Spread shrinkage",1861,0.476835679828064
+2022-11-16,"All","Contract IV","Spread shrinkage",1896,0.558410042498189
+2022-11-17,"All","Contract IV","Spread shrinkage",1984,0.316619430990502
+2022-11-18,"All","Contract IV","Spread shrinkage",2021,0.390471904141114
+2022-11-21,"All","Contract IV","Spread shrinkage",1958,0.543950966739023
+2022-11-22,"All","Contract IV","Spread shrinkage",1843,0.382417783512774
+2022-11-23,"All","Contract IV","Spread shrinkage",1843,0.340048119319807
+2022-11-25,"All","Contract IV","Spread shrinkage",1757,0.225994846699207
+2022-11-28,"All","Contract IV","Spread shrinkage",1549,0.617302036361597
+2022-11-29,"All","Contract IV","Spread shrinkage",1734,0.349413534969658
+2022-11-30,"All","Contract IV","Spread shrinkage",1487,0.524216039361587
+2022-12-01,"All","Contract IV","Spread shrinkage",1763,0.410569068423295
+2022-12-02,"All","Contract IV","Spread shrinkage",1776,0.567170642600158
+2022-12-05,"All","Contract IV","Spread shrinkage",1756,0.273064214189682
+2022-12-06,"All","Contract IV","Spread shrinkage",1797,0.437994282080209
+2022-12-07,"All","Contract IV","Spread shrinkage",1982,0.26882445407275
+2022-12-08,"All","Contract IV","Spread shrinkage",1924,0.149757799652268
+2022-12-09,"All","Contract IV","Spread shrinkage",1976,0.148129674578113
+2022-12-12,"All","Contract IV","Spread shrinkage",1745,1.28175139713128
+2022-12-13,"All","Contract IV","Spread shrinkage",1898,1.26884638276193
+2022-12-14,"All","Contract IV","Spread shrinkage",1840,1.12055754969007
+2022-12-15,"All","Contract IV","Spread shrinkage",1722,0.282457463931898
+2022-12-16,"All","Contract IV","Spread shrinkage",2016,0.433654778066165
+2022-12-19,"All","Contract IV","Spread shrinkage",2024,0.369264980100876
+2022-12-20,"All","Contract IV","Spread shrinkage",2024,0.416483699830395
+2022-12-21,"All","Contract IV","Spread shrinkage",2036,0.47074438201668
+2022-12-22,"All","Contract IV","Spread shrinkage",2129,0.754742007178224
+2022-12-23,"All","Contract IV","Spread shrinkage",2168,0.459535460514633
+2022-12-27,"All","Contract IV","Spread shrinkage",2130,0.428641912616211
+2022-12-28,"All","Contract IV","Spread shrinkage",2068,0.264412961693386
+2022-12-29,"All","Contract IV","Spread shrinkage",2020,0.292555220901557
+2022-12-30,"All","Contract IV","Spread shrinkage",2198,0.148961096021742
+2022-11-01,"Narrow","Contract IV","Spread shrinkage",770,0.175743393764172
+2022-11-02,"Narrow","Contract IV","Spread shrinkage",730,0.445310760849408
+2022-11-03,"Narrow","Contract IV","Spread shrinkage",438,0.576134635906875
+2022-11-04,"Narrow","Contract IV","Spread shrinkage",793,0.126799240656299
+2022-11-07,"Narrow","Contract IV","Spread shrinkage",639,0.0491238062643939
+2022-11-08,"Narrow","Contract IV","Spread shrinkage",719,0.794290709847546
+2022-11-09,"Narrow","Contract IV","Spread shrinkage",702,0.230067191798942
+2022-11-10,"Narrow","Contract IV","Spread shrinkage",545,0.419153092910192
+2022-11-11,"Narrow","Contract IV","Spread shrinkage",522,0.565112682250806
+2022-11-14,"Narrow","Contract IV","Spread shrinkage",378,0.110146057565178
+2022-11-15,"Narrow","Contract IV","Spread shrinkage",639,0.372490644011334
+2022-11-16,"Narrow","Contract IV","Spread shrinkage",398,0.431741098566814
+2022-11-17,"Narrow","Contract IV","Spread shrinkage",639,0.188086966908151
+2022-11-18,"Narrow","Contract IV","Spread shrinkage",692,0.325217106312178
+2022-11-21,"Narrow","Contract IV","Spread shrinkage",860,0.586949735486869
+2022-11-22,"Narrow","Contract IV","Spread shrinkage",700,0.298098716300616
+2022-11-23,"Narrow","Contract IV","Spread shrinkage",662,0.264177259584096
+2022-11-25,"Narrow","Contract IV","Spread shrinkage",589,0.0915197762378293
+2022-11-29,"Narrow","Contract IV","Spread shrinkage",713,0.302025149251987
+2022-11-30,"Narrow","Contract IV","Spread shrinkage",509,0.395657911005528
+2022-12-01,"Narrow","Contract IV","Spread shrinkage",344,0.413273175318383
+2022-12-02,"Narrow","Contract IV","Spread shrinkage",630,0.53860292733866
+2022-12-05,"Narrow","Contract IV","Spread shrinkage",564,0.152619067496776
+2022-12-06,"Narrow","Contract IV","Spread shrinkage",613,0.339254553331233
+2022-12-07,"Narrow","Contract IV","Spread shrinkage",502,0.278578617706046
+2022-12-08,"Narrow","Contract IV","Spread shrinkage",665,0.11177946857194
+2022-12-09,"Narrow","Contract IV","Spread shrinkage",617,0.0906282192217046
+2022-12-12,"Narrow","Contract IV","Spread shrinkage",553,1.03655423054473
+2022-12-13,"Narrow","Contract IV","Spread shrinkage",436,1.22269755856945
+2022-12-14,"Narrow","Contract IV","Spread shrinkage",166,0.903163707455674
+2022-12-15,"Narrow","Contract IV","Spread shrinkage",31,0.0924512997586133
+2022-12-16,"Narrow","Contract IV","Spread shrinkage",306,0.309124205393269
+2022-12-19,"Narrow","Contract IV","Spread shrinkage",437,0.311946166557699
+2022-12-20,"Narrow","Contract IV","Spread shrinkage",581,0.418277714297423
+2022-12-21,"Narrow","Contract IV","Spread shrinkage",634,0.387345535368004
+2022-12-22,"Narrow","Contract IV","Spread shrinkage",595,0.63330359848225
+2022-12-23,"Narrow","Contract IV","Spread shrinkage",410,0.281651482072341
+2022-12-27,"Narrow","Contract IV","Spread shrinkage",557,0.333411344391317
+2022-12-28,"Narrow","Contract IV","Spread shrinkage",644,0.159084823512169
+2022-12-29,"Narrow","Contract IV","Spread shrinkage",555,0.0724458235214807
+2022-12-30,"Narrow","Contract IV","Spread shrinkage",812,0.0650936131098991
+2022-11-01,"Middle","Contract IV","Spread shrinkage",668,0.25398379360507
+2022-11-02,"Middle","Contract IV","Spread shrinkage",534,0.459264304634325
+2022-11-03,"Middle","Contract IV","Spread shrinkage",690,0.667423015028609
+2022-11-04,"Middle","Contract IV","Spread shrinkage",493,0.199222159377988
+2022-11-07,"Middle","Contract IV","Spread shrinkage",625,0.0789992037893675
+2022-11-08,"Middle","Contract IV","Spread shrinkage",673,0.881731948075857
+2022-11-09,"Middle","Contract IV","Spread shrinkage",616,0.263046064592414
+2022-11-10,"Middle","Contract IV","Spread shrinkage",483,0.466551463346629
+2022-11-11,"Middle","Contract IV","Spread shrinkage",614,0.554546446195803
+2022-11-14,"Middle","Contract IV","Spread shrinkage",672,0.121690979202941
+2022-11-15,"Middle","Contract IV","Spread shrinkage",596,0.502797382151471
+2022-11-16,"Middle","Contract IV","Spread shrinkage",651,0.546768506220831
+2022-11-17,"Middle","Contract IV","Spread shrinkage",662,0.341321611506689
+2022-11-18,"Middle","Contract IV","Spread shrinkage",651,0.393929257592005
+2022-11-21,"Middle","Contract IV","Spread shrinkage",553,0.565518846703976
+2022-11-22,"Middle","Contract IV","Spread shrinkage",565,0.296039157783209
+2022-11-23,"Middle","Contract IV","Spread shrinkage",541,0.238503550803152
+2022-11-25,"Middle","Contract IV","Spread shrinkage",524,0.162088095538611
+2022-11-28,"Middle","Contract IV","Spread shrinkage",46,0.49699119439241
+2022-11-29,"Middle","Contract IV","Spread shrinkage",528,0.411720088480468
+2022-11-30,"Middle","Contract IV","Spread shrinkage",457,0.416894820477175
+2022-12-01,"Middle","Contract IV","Spread shrinkage",566,0.408189889309997
+2022-12-02,"Middle","Contract IV","Spread shrinkage",539,0.59285910568937
+2022-12-05,"Middle","Contract IV","Spread shrinkage",558,0.251731098151128
+2022-12-06,"Middle","Contract IV","Spread shrinkage",545,0.409233305055117
+2022-12-07,"Middle","Contract IV","Spread shrinkage",626,0.290650093934052
+2022-12-08,"Middle","Contract IV","Spread shrinkage",587,0.115868103223119
+2022-12-09,"Middle","Contract IV","Spread shrinkage",662,0.112309365147213
+2022-12-12,"Middle","Contract IV","Spread shrinkage",591,1.20199111075678
+2022-12-13,"Middle","Contract IV","Spread shrinkage",687,1.3291468064169
+2022-12-14,"Middle","Contract IV","Spread shrinkage",603,1.04340682574202
+2022-12-15,"Middle","Contract IV","Spread shrinkage",476,0.104618528462718
+2022-12-16,"Middle","Contract IV","Spread shrinkage",631,0.34987161822934
+2022-12-19,"Middle","Contract IV","Spread shrinkage",648,0.307736233302549
+2022-12-20,"Middle","Contract IV","Spread shrinkage",632,0.427345024431333
+2022-12-21,"Middle","Contract IV","Spread shrinkage",622,0.427472762568867
+2022-12-22,"Middle","Contract IV","Spread shrinkage",701,0.703485666074165
+2022-12-23,"Middle","Contract IV","Spread shrinkage",748,0.345034676204236
+2022-12-27,"Middle","Contract IV","Spread shrinkage",696,0.349960413521784
+2022-12-28,"Middle","Contract IV","Spread shrinkage",613,0.168391757100399
+2022-12-29,"Middle","Contract IV","Spread shrinkage",631,0.102363596523014
+2022-12-30,"Middle","Contract IV","Spread shrinkage",578,0.113063771091225
+2022-11-01,"Wide","Contract IV","Spread shrinkage",580,0.240264994326127
+2022-11-02,"Wide","Contract IV","Spread shrinkage",500,0.866921504113386
+2022-11-03,"Wide","Contract IV","Spread shrinkage",753,0.847189317922867
+2022-11-04,"Wide","Contract IV","Spread shrinkage",706,0.608617924712013
+2022-11-07,"Wide","Contract IV","Spread shrinkage",717,0.309470518661113
+2022-11-08,"Wide","Contract IV","Spread shrinkage",693,1.12866595165063
+2022-11-09,"Wide","Contract IV","Spread shrinkage",644,0.492899257117752
+2022-11-10,"Wide","Contract IV","Spread shrinkage",430,0.748656916821336
+2022-11-11,"Wide","Contract IV","Spread shrinkage",682,0.74819329377693
+2022-11-14,"Wide","Contract IV","Spread shrinkage",772,0.303301185308886
+2022-11-15,"Wide","Contract IV","Spread shrinkage",626,0.558630094048735
+2022-11-16,"Wide","Contract IV","Spread shrinkage",847,0.626878613692106
+2022-11-17,"Wide","Contract IV","Spread shrinkage",683,0.41292894936079
+2022-11-18,"Wide","Contract IV","Spread shrinkage",678,0.453754474939186
+2022-11-21,"Wide","Contract IV","Spread shrinkage",545,0.454215225924771
+2022-11-22,"Wide","Contract IV","Spread shrinkage",578,0.568970154768338
+2022-11-23,"Wide","Contract IV","Spread shrinkage",640,0.504363932933169
+2022-11-25,"Wide","Contract IV","Spread shrinkage",644,0.400983905876077
+2022-11-28,"Wide","Contract IV","Spread shrinkage",1503,0.620984204512351
+2022-11-29,"Wide","Contract IV","Spread shrinkage",493,0.351218927998039
+2022-11-30,"Wide","Contract IV","Spread shrinkage",521,0.743950942170434
+2022-12-01,"Wide","Contract IV","Spread shrinkage",853,0.411057230915929
+2022-12-02,"Wide","Contract IV","Spread shrinkage",607,0.574010146734685
+2022-12-05,"Wide","Contract IV","Spread shrinkage",634,0.398986834827399
+2022-12-06,"Wide","Contract IV","Spread shrinkage",639,0.557246529657357
+2022-12-07,"Wide","Contract IV","Spread shrinkage",854,0.247092087916909
+2022-12-08,"Wide","Contract IV","Spread shrinkage",672,0.216943576396804
+2022-12-09,"Wide","Contract IV","Spread shrinkage",697,0.233052834977195
+2022-12-12,"Wide","Contract IV","Spread shrinkage",601,1.58579858909417
+2022-12-13,"Wide","Contract IV","Spread shrinkage",775,1.24135541024186
+2022-12-14,"Wide","Contract IV","Spread shrinkage",1071,1.19769038288483
+2022-12-15,"Wide","Contract IV","Spread shrinkage",1215,0.356977237078154
+2022-12-16,"Wide","Contract IV","Spread shrinkage",1079,0.517967594650912
+2022-12-19,"Wide","Contract IV","Spread shrinkage",939,0.438401241489252
+2022-12-20,"Wide","Contract IV","Spread shrinkage",811,0.406734403217403
+2022-12-21,"Wide","Contract IV","Spread shrinkage",780,0.573039018006167
+2022-12-22,"Wide","Contract IV","Spread shrinkage",833,0.884617815447192
+2022-12-23,"Wide","Contract IV","Spread shrinkage",1010,0.616544389054747
+2022-12-27,"Wide","Contract IV","Spread shrinkage",877,0.551567511100803
+2022-12-28,"Wide","Contract IV","Spread shrinkage",811,0.420630371562935
+2022-12-29,"Wide","Contract IV","Spread shrinkage",834,0.582928878609955
+2022-12-30,"Wide","Contract IV","Spread shrinkage",808,0.258922791484928

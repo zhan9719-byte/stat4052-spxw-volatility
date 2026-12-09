@@ -1,0 +1,61 @@
+"fold","method","features","parameter","value","mae","n_dates","n"
+"2022-08","Persistence","Benchmark","fixed",NA,0.374249254508325,23,47754
+"2022-08","Interpolation","Benchmark","fixed",NA,0.374213305168225,23,47754
+"2022-08","Ridge","Own","lambda",0.001,0.364268517931125,23,47754
+"2022-08","Ridge","Own","lambda",0.1,0.372062679264859,23,47754
+"2022-08","Ridge","Own","lambda",1,0.374876640935272,23,47754
+"2022-08","Ridge","Own","lambda",10,0.37497176436559,23,47754
+"2022-08","Ridge","Own","lambda",100,0.375603922412486,23,47754
+"2022-08","Ridge","Neighbors","lambda",0.001,0.36165231450744,23,47754
+"2022-08","Ridge","Neighbors","lambda",0.1,0.3686281263683,23,47754
+"2022-08","Ridge","Neighbors","lambda",1,0.373049718368291,23,47754
+"2022-08","Ridge","Neighbors","lambda",10,0.374459573453928,23,47754
+"2022-08","Ridge","Neighbors","lambda",100,0.375529355304487,23,47754
+"2022-08","GAM","Own","basis dimension",5,0.362382087518879,23,47754
+"2022-08","GAM","Own","basis dimension",9,0.378442444131126,23,47754
+"2022-08","GAM","Neighbors","basis dimension",5,0.360588122854389,23,47754
+"2022-08","GAM","Neighbors","basis dimension",9,0.363982710113762,23,47754
+"2022-08","Random forest","Own","maximum depth",6,0.384944817051551,23,47754
+"2022-08","Random forest","Own","maximum depth",12,0.388036534179553,23,47754
+"2022-08","Random forest","Neighbors","maximum depth",6,0.377733298873056,23,47754
+"2022-08","Random forest","Neighbors","maximum depth",12,0.37713028205274,23,47754
+"2022-09","Persistence","Benchmark","fixed",NA,0.475905715796769,21,43947
+"2022-09","Interpolation","Benchmark","fixed",NA,0.475826833599041,21,43947
+"2022-09","Ridge","Own","lambda",0.001,0.468504400585485,21,43947
+"2022-09","Ridge","Own","lambda",0.1,0.471433898779158,21,43947
+"2022-09","Ridge","Own","lambda",1,0.478374002811856,21,43947
+"2022-09","Ridge","Own","lambda",10,0.477750081334335,21,43947
+"2022-09","Ridge","Own","lambda",100,0.477298289244774,21,43947
+"2022-09","Ridge","Neighbors","lambda",0.001,0.469814787421317,21,43947
+"2022-09","Ridge","Neighbors","lambda",0.1,0.472873227450353,21,43947
+"2022-09","Ridge","Neighbors","lambda",1,0.479555827221368,21,43947
+"2022-09","Ridge","Neighbors","lambda",10,0.478110965867954,21,43947
+"2022-09","Ridge","Neighbors","lambda",100,0.477339974640625,21,43947
+"2022-09","GAM","Own","basis dimension",5,0.462320438223682,21,43947
+"2022-09","GAM","Own","basis dimension",9,0.463983656709457,21,43947
+"2022-09","GAM","Neighbors","basis dimension",5,0.461523973418344,21,43947
+"2022-09","GAM","Neighbors","basis dimension",9,0.459596353851489,21,43947
+"2022-09","Random forest","Own","maximum depth",6,0.467187819996255,21,43947
+"2022-09","Random forest","Own","maximum depth",12,0.458353740645177,21,43947
+"2022-09","Random forest","Neighbors","maximum depth",6,0.467967792287855,21,43947
+"2022-09","Random forest","Neighbors","maximum depth",12,0.453614512145425,21,43947
+"2022-10","Persistence","Benchmark","fixed",NA,0.493786773743135,21,42549
+"2022-10","Interpolation","Benchmark","fixed",NA,0.493648898122548,21,42549
+"2022-10","Ridge","Own","lambda",0.001,0.527724285146427,21,42549
+"2022-10","Ridge","Own","lambda",0.1,0.508009944996123,21,42549
+"2022-10","Ridge","Own","lambda",1,0.495720874009121,21,42549
+"2022-10","Ridge","Own","lambda",10,0.493707670759581,21,42549
+"2022-10","Ridge","Own","lambda",100,0.493508065489887,21,42549
+"2022-10","Ridge","Neighbors","lambda",0.001,0.527995162740548,21,42549
+"2022-10","Ridge","Neighbors","lambda",0.1,0.508188096596175,21,42549
+"2022-10","Ridge","Neighbors","lambda",1,0.495300370629241,21,42549
+"2022-10","Ridge","Neighbors","lambda",10,0.493573002314385,21,42549
+"2022-10","Ridge","Neighbors","lambda",100,0.49349047040193,21,42549
+"2022-10","GAM","Own","basis dimension",5,0.546465551439601,21,42549
+"2022-10","GAM","Own","basis dimension",9,0.546766849817822,21,42549
+"2022-10","GAM","Neighbors","basis dimension",5,0.548200707120344,21,42549
+"2022-10","GAM","Neighbors","basis dimension",9,0.54856209241316,21,42549
+"2022-10","Random forest","Own","maximum depth",6,0.506668374582532,21,42549
+"2022-10","Random forest","Own","maximum depth",12,0.542339995391004,21,42549
+"2022-10","Random forest","Neighbors","maximum depth",6,0.501131276476475,21,42549
+"2022-10","Random forest","Neighbors","maximum depth",12,0.538857403030089,21,42549

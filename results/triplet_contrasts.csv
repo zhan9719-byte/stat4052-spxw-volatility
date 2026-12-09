@@ -1,0 +1,49 @@
+"band","outcome","reference","candidate","mean_gain","lower_95","upper_95","days_improved"
+"All","Local gap","Persistence","Interpolation",0.0015531958565126,0.00112048974326004,0.00205627137658756,40
+"All","Local gap","Persistence","Global shrinkage",0.00177123706991927,0.00139145261738216,0.00220673462639143,42
+"All","Local gap","Persistence","Spread shrinkage",0.00185820688774744,0.00152760874068576,0.00223112750386986,42
+"All","Local gap","Interpolation","Global shrinkage",0.000218041213406676,0.00014957399911304,0.000277561399097655,41
+"All","Local gap","Interpolation","Spread shrinkage",0.000305011031234846,0.00017249023555794,0.00041540014310288,40
+"All","Local gap","Global shrinkage","Spread shrinkage",8.69698178281698e-05,2.07441254710852e-05,0.000139642076268674,37
+"All","Contract IV","Persistence","Interpolation",-0.000624804935242617,-0.00129540085364976,2.45800739731744e-06,16
+"All","Contract IV","Persistence","Global shrinkage",-0.000500174126445781,-0.00106244850919226,2.59175475369647e-05,16
+"All","Contract IV","Persistence","Spread shrinkage",-0.000418623804834589,-0.000906067353354468,3.4812728641963e-05,16
+"All","Contract IV","Interpolation","Global shrinkage",0.000124630808796837,2.23450645727559e-05,0.000233588955303012,30
+"All","Contract IV","Interpolation","Spread shrinkage",0.000206181130408029,2.87738836877109e-05,0.000392451761584545,30
+"All","Contract IV","Global shrinkage","Spread shrinkage",8.15503216111917e-05,5.40161724345445e-06,0.000158719218200204,30
+"Narrow","Local gap","Persistence","Interpolation",0.00124569259063991,0.00109984035080154,0.00138095930284343,40
+"Narrow","Local gap","Persistence","Global shrinkage",0.00123259261379692,0.00109555510466129,0.00135874837567028,40
+"Narrow","Local gap","Persistence","Spread shrinkage",0.00124887335303082,0.00110513067655886,0.00138211521415835,40
+"Narrow","Local gap","Interpolation","Global shrinkage",-1.30999768429948e-05,-2.69230342054404e-05,1.19692962679079e-06,14
+"Narrow","Local gap","Interpolation","Spread shrinkage",3.18076239090309e-06,-5.02969111045955e-07,7.13270899168938e-06,22
+"Narrow","Local gap","Global shrinkage","Spread shrinkage",1.62807392338979e-05,5.66759955526908e-06,2.6654643114288e-05,29
+"Narrow","Contract IV","Persistence","Interpolation",-7.8521504464887e-06,-6.77618356430732e-05,4.92983080163783e-05,17
+"Narrow","Contract IV","Persistence","Global shrinkage",-3.97485866120997e-06,-5.47093512887606e-05,4.43275459612974e-05,18
+"Narrow","Contract IV","Persistence","Spread shrinkage",-6.76507081569769e-06,-6.42935893301187e-05,4.80483240725238e-05,17
+"Narrow","Contract IV","Interpolation","Global shrinkage",3.87729178527873e-06,-5.26722614133231e-06,1.32121792111202e-05,26
+"Narrow","Contract IV","Interpolation","Spread shrinkage",1.08707963079101e-06,-1.36619253914947e-06,3.58762523649073e-06,26
+"Narrow","Contract IV","Global shrinkage","Spread shrinkage",-2.79021215448772e-06,-9.60782927256527e-06,3.88490244348834e-06,15
+"Middle","Local gap","Persistence","Interpolation",0.00184459722135175,0.00162891332535545,0.00209858168498601,42
+"Middle","Local gap","Persistence","Global shrinkage",0.00183111975815693,0.00163566407893324,0.00206454353983573,42
+"Middle","Local gap","Persistence","Spread shrinkage",0.00185501634962009,0.00164793973839698,0.00210150536780955,42
+"Middle","Local gap","Interpolation","Global shrinkage",-1.34774631948219e-05,-4.00069915792304e-05,1.27744595073197e-05,19
+"Middle","Local gap","Interpolation","Spread shrinkage",1.0419128268341e-05,-3.96030699992855e-06,2.44201993229603e-05,25
+"Middle","Local gap","Global shrinkage","Spread shrinkage",2.38965914631629e-05,1.08043334193106e-05,3.81465720648754e-05,28
+"Middle","Contract IV","Persistence","Interpolation",-7.2825026362236e-05,-0.00025476452159542,7.73083189111345e-05,18
+"Middle","Contract IV","Persistence","Global shrinkage",-5.54112215517897e-05,-0.000209007294952865,7.12930740384344e-05,19
+"Middle","Contract IV","Persistence","Spread shrinkage",-6.29368883336109e-05,-0.000229234969802028,7.45064660424557e-05,19
+"Middle","Contract IV","Interpolation","Global shrinkage",1.74138048104463e-05,-6.55315988864403e-06,4.61412275531034e-05,25
+"Middle","Contract IV","Interpolation","Spread shrinkage",9.88813802862513e-06,-3.17610865296731e-06,2.56044666011324e-05,25
+"Middle","Contract IV","Global shrinkage","Spread shrinkage",-7.52566678182118e-06,-2.05981926612262e-05,3.37705123567672e-06,17
+"Wide","Local gap","Persistence","Interpolation",0.00118604536576349,0.000360036603665423,0.00195905725927059,29
+"Wide","Local gap","Persistence","Global shrinkage",0.00183648203798666,0.00111230684184016,0.00251698737028589,35
+"Wide","Local gap","Persistence","Spread shrinkage",0.00209321966385819,0.00146343947928266,0.00268950782057018,38
+"Wide","Local gap","Interpolation","Global shrinkage",0.000650436672223173,0.000543945980563837,0.000764475703402681,41
+"Wide","Local gap","Interpolation","Spread shrinkage",0.000907174298094703,0.000709780162477695,0.00111663935294962,40
+"Wide","Local gap","Global shrinkage","Spread shrinkage",0.00025673762587153,0.000164096835202857,0.000354558076439477,36
+"Wide","Contract IV","Persistence","Interpolation",-0.00167020143332565,-0.00349275105785506,2.04039389665787e-05,14
+"Wide","Contract IV","Persistence","Global shrinkage",-0.00134311815062512,-0.0028751527394361,7.17899777364615e-05,14
+"Wide","Contract IV","Persistence","Spread shrinkage",-0.00109798731235105,-0.00239646198381628,9.83728299827385e-05,14
+"Wide","Contract IV","Interpolation","Global shrinkage",0.000327083282700528,4.99388332395229e-05,0.000629745301423324,30
+"Wide","Contract IV","Interpolation","Spread shrinkage",0.000572214120974599,7.64740623256109e-05,0.00111212688044323,30
+"Wide","Contract IV","Global shrinkage","Spread shrinkage",0.000245130838274071,2.74638943714985e-05,0.000481809230593727,30
