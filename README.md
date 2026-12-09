@@ -21,10 +21,10 @@ The own-contract forest had the smallest observed test error among fitted models
 
 ## Reproduce the study
 
-Run the following commands from the repository root. The analysis used R 4.5.0 with digest 0.6.37, ggplot2 3.5.1, mgcv 1.9-3 and ranger 0.17.0. The report uses Python 3, NumPy, pandas, Matplotlib and pdfLaTeX (Latin Modern and standard LaTeX packages). The input cleaner requires Python 3.11 or newer. The tested rebuild used Python 3.12 with the NumPy and pandas versions below.
+Run the following commands from the repository root. The analysis used R 4.5.0 with digest 0.6.37, ggplot2 3.5.1, mgcv 1.9-3 and ranger 0.17.0. The report uses Python 3, NumPy, pandas and pdfLaTeX (Latin Modern and standard LaTeX packages). The input cleaner requires Python 3.11 or newer. The tested rebuild used Python 3.12 with the NumPy and pandas versions below.
 
 ```sh
-python3 -m pip install numpy==2.3.5 pandas==2.2.3 matplotlib
+python3 -m pip install numpy==2.3.5 pandas==2.2.3
 Rscript -e 'install.packages(c("digest", "ggplot2", "mgcv", "ranger"), repos="https://cloud.r-project.org")'
 python3 tools/upstream/clean_data.py
 Rscript --vanilla run.R
@@ -32,7 +32,7 @@ Rscript --vanilla run.R
 
 The cleaner obtains the **HistoricalData.net 2022 H2 free sample** and verifies its checksum. If you already have the original archive, set `SPXW_RAW_ZIP` to its absolute path before running both commands. This avoids downloading the same source again when the pipeline builds the eligibility extract. The single-user local coursework archive already includes both prepared inputs. In a fresh checkout, quote-level files and fitted-model objects are generated locally. [Vendor sample and field definitions](https://historicaldata.net/options.html) · [Reconstruction details and hashes](tools/upstream/README.md)
 
-To regenerate the paper from the committed aggregate results without fitting models, run `python3 report/prepare.py --compile`. This refreshes the tables, numerical summaries and vector figures and writes `report/SPXW_Report.pdf`. To compile the archived paper directly in Overleaf, use `report/main.tex` and `report/assets/` together, with `main.tex` as the main document. The renderer also accepts `SPXW_AUTHORS` (comma-separated) and `SPXW_REPO_URL` when a different authorized byline or project URL is needed.
+To regenerate the paper from the committed aggregate results without fitting models, run `python3 report/prepare.py --compile`. This refreshes the tables and numerical summaries, copies the six original color figures from the R analysis into the Overleaf assets, and writes `report/SPXW_Report.pdf`. To compile the archived paper directly in Overleaf, use `report/main.tex` and `report/assets/` together, with `main.tex` as the main document. The renderer also accepts `SPXW_AUTHORS` (comma-separated) and `SPXW_REPO_URL` when a different authorized byline or project URL is needed.
 
 ## Where to find the code
 

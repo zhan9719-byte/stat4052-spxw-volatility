@@ -1,4 +1,4 @@
-"""Refresh the LaTeX tables and print figures from the R analysis outputs."""
+"""Refresh the LaTeX tables and include the original color figures from the R analysis."""
 import argparse
 import os
 from pathlib import Path
@@ -7,10 +7,6 @@ import subprocess
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-from matplotlib.ticker import MaxNLocator, FormatStrFormatter
 import numpy as np
 import pandas as pd
 
@@ -19,22 +15,18 @@ RESULTS = HERE.parent / "results"
 ART = HERE / "assets"
 ART.mkdir(exist_ok=True)
 METHODS = ["Ridge", "GAM", "Random forest"]
-plt.rcParams.update({
-    "font.family": "STIXGeneral", "font.size": 9, "mathtext.fontset": "stix",
-    "axes.spines.top": False, "axes.spines.right": False, "axes.linewidth": .65,
-    "xtick.direction": "out", "ytick.direction": "out", "xtick.major.size": 3,
-    "ytick.major.size": 3, "legend.frameon": False, "pdf.fonttype": 42,
-    "figure.facecolor": "white", "axes.facecolor": "white",
-})
+FIGURE_FILES = (
+    "test_mae.png",
+    "daily_neighbor_gain.png",
+    "ridge_validation.png",
+    "gam_partial_effects.png",
+    "forest_importance.png",
+    "spread_shrinkage_gain.png",
+)
 
 
 def read(name):
     return pd.read_csv(RESULTS / f"{name}.csv")
-
-
-def save(fig, name):
-    fig.savefig(ART / name, metadata={"CreationDate": None, "ModDate": None})
-    plt.close(fig)
 
 
 def latex_text(value):
@@ -113,65 +105,6 @@ def build_tables():
     ), encoding="utf-8")
 
 
-def gain_figure():
-    data = read("neighbor_contrasts").set_index("method").loc[METHODS]
-    fig, ax = plt.subplots(figsize=(6.4, 1.72))
-    fig.subplots_adjust(left=.16, right=.97, top=.94, bottom=.31)
-    ax.axvline(0, color=".38", lw=.8, ls="--")
-    y = np.arange(len(data))[::-1]
-    ax.errorbar(data.mean_gain, y, xerr=[data.mean_gain-data.lower_95, data.upper_95-data.mean_gain],
-                fmt="o", color="black", lw=1.15, markersize=4.3, capsize=3)
-    ax.set(yticks=y, yticklabels=METHODS, ylim=(-.5,2.5), xlim=(-.012,.0102),
-           xlabel="Own-only MAE minus augmented MAE (IV points)")
-    ax.set_xticks([-.010,-.005,0,.005,.010], ["−0.010","−0.005","0","0.005","0.010"])
-    ax.spines["left"].set_visible(False)
-    ax.tick_params(axis="y", length=0, pad=5)
-    save(fig, "neighbor-gains.pdf")
-
-
-def fitted_curves():
-    ridge = read("ridge_validation")
-    gam = read("gam_smooth_grid").query("variable == 'interp_gap'").sort_values("x_display")
-    fig, (a, b) = plt.subplots(1, 2, figsize=(6.45, 2.16))
-    fig.subplots_adjust(left=.095, right=.976, bottom=.245, top=.84, wspace=.48)
-    for key, label, ls, marker in [("Own","Own","-","o"), ("Neighbors","Own + neighbors","--","s")]:
-        r = ridge[ridge.features == key].sort_values("value")
-        a.plot(r.value, r.mae, ls=ls, marker=marker, lw=.95, ms=3.2, mfc="white", color="black", label=label)
-    a.set(xscale="log", xlabel="Penalty (log scale)", ylabel="Validation MAE (IV points)")
-    a.set_xticks([.001,.1,1,10,100],[".001",".1","1","10","100"])
-    a.set_yticks([.446,.448,.450])
-    a.legend(fontsize=7.5, loc="upper right", borderaxespad=.12, labelspacing=.12)
-    b.fill_between(gam.x_display, gam.lower, gam.upper, color=".85", linewidth=0)
-    b.axhline(0,color=".4",lw=.65,ls="--")
-    b.plot(gam.x_display, gam.effect, color="black", lw=1.2)
-    b.set(xlabel="Neighbor correction (IV points)", ylabel="Fitted effect (IV points)")
-    b.xaxis.set_major_locator(MaxNLocator(4)); b.yaxis.set_major_locator(MaxNLocator(4))
-    b.xaxis.set_major_formatter(FormatStrFormatter("%.2f"))
-    for ax, label in [(a,"(a) Ridge"),(b,"(b) Additive model")]:
-        ax.set_title(label, loc="left", fontsize=10)
-    save(fig,"fitted-curves.pdf")
-
-
-def importance_figure():
-    data = read("forest_importance").set_index("variable")
-    order = ["T", "log_moneyness", "iv_pp", "rel_spread", "is_put", "bracket_width", "neighbor_slope", "interp_gap"]
-    data = data.loc[order]
-    labels = ["Time to expiry","Log moneyness","Current IV","Relative spread","Put indicator",
-              "Bracket width","Neighbor slope","Neighbor correction"]
-    fig, ax = plt.subplots(figsize=(6.4, 1.95))
-    fig.subplots_adjust(left=.23, right=.96, top=.98, bottom=.24)
-    y = np.arange(len(data))[::-1]
-    ax.plot(data.own,y+.15,"o",mfc="white",mec="black",ms=4,lw=0,label="Own only")
-    ax.plot(data.neighbors,y-.15,"s",color="black",ms=3.4,lw=0,label="Own + neighbors")
-    ax.set(yticks=y,yticklabels=labels,xlim=(-.0006,.036), ylim=(-.6,len(y)-.4),
-           xlabel="Increase in out-of-bag MSE after permutation (squared IV points)")
-    ax.set_xticks([0,.01,.02,.03],["0","0.01","0.02","0.03"])
-    ax.spines["left"].set_visible(False)
-    ax.tick_params(axis="y", length=0, labelsize=8.6)
-    ax.legend(fontsize=8,loc="lower right",borderaxespad=.25)
-    save(fig,"forest-importance.pdf")
-
-
 def compile_pdf():
     compiler = shutil.which("pdflatex")
     if compiler is None:
@@ -193,9 +126,8 @@ if __name__ == "__main__":
     parser.add_argument("--compile", action="store_true", help="Also build the report PDF.")
     args = parser.parse_args()
     build_tables()
-    gain_figure()
-    fitted_curves()
-    importance_figure()
+    for filename in FIGURE_FILES:
+        shutil.copyfile(HERE.parent / "figures" / filename, ART / filename)
     authors = os.environ.get("SPXW_AUTHORS") or "Xuanrui Zhang, Shiyu Kang, Davis Scheskie, David Kim"
     author_tex = r"\quad ".join(latex_text(x.strip()) for x in authors.split(","))
     repo = os.environ.get("SPXW_REPO_URL") or "https://github.com/zhan9719-byte/stat4052-spxw-volatility"

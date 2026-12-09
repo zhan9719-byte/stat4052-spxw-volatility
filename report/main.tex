@@ -110,30 +110,44 @@ Method & Inputs & Selected setting & Validation & Test\\
 
 Before November, ridge with neighbors had the lowest validation error among fitted models. On the test dates, the own-contract forest had the lowest error among fitted models (\forestMAE). Its observed gain over the validation-leading ridge was \(\forestVsRidge\) points, with a paired interval of \(\forestVsRidgeCI\). This comparison is descriptive because we identified the forest as the leader after observing the test ranking.
 
-Persistence had the lowest test MAE overall (\persistMAE), followed by interpolation (\interpMAE). The gain from replacing persistence with the own-contract forest was \(\forestVsPersist\) points, with interval \(\forestVsPersistCI\). The difference is small relative to the uncertainty across dates. A ranking based on the number of contracts alone would conceal how much the methods' relative performance varied from one close to the next.
+Persistence had the lowest test MAE overall (\persistMAE), followed by interpolation (\interpMAE). Figure~\ref{fig:ranking} shows how closely these benchmarks and the two forests clustered. The gain from replacing persistence with the own-contract forest was \(\forestVsPersist\) points, with a paired interval of \(\forestVsPersistCI\). The difference is small relative to the uncertainty across dates.
 
 \clearpage
+\begin{figure}[h!]\centering
+\includegraphics[width=.91\linewidth]{assets/test_mae.png}
+\caption{Test MAE for all eight forecasts on the same 42 dates. Squares mark fixed benchmarks, circles mark own-contract fits, and triangles mark fits with neighboring strikes. Lower values indicate smaller errors.}\label{fig:ranking}
+\end{figure}
+
 \subsection{What did the two neighboring quotes add?}
-Figure~\ref{fig:gain} compares each model with its own augmented fit. Ridge gained \(\ridgeGain\) points on average (95\% interval \(\ridgeGainCI\)), with smaller error on \ridgeGainWins{} of 42 dates. The GAM's gain was \(\gamGain\), with interval \(\gamGainCI\). Adding the three predictors raised its error on 30 dates. The forest gained on \forestGainWins{} dates, yet its average gain was \(\forestGain\), with interval \(\forestGainCI\). A modest win on many sessions can be outweighed by a larger loss on a few.
+Figure~\ref{fig:gain} shows the gain from adding neighbors separately on each date. Ridge gained \(\ridgeGain\) points on average (95\% interval \(\ridgeGainCI\)), with smaller error on \ridgeGainWins{} of 42 dates. The GAM's gain was \(\gamGain\), with interval \(\gamGainCI\). Adding the three predictors raised its error on 30 dates. The forest gained on \forestGainWins{} dates, yet its average gain was \(\forestGain\), with interval \(\forestGainCI\). Several large losses outweighed smaller gains.
 
 \begin{figure}[h!]\centering
-\includegraphics[width=.94\linewidth]{assets/neighbor-gains.pdf}
-\caption{Mean within-model gain on the 42 test dates. Positive values favor adding neighbors. Bars are paired 95\% block-bootstrap intervals.}\label{fig:gain}
+\includegraphics[width=.96\linewidth]{assets/daily_neighbor_gain.png}
+\caption{Daily own-only MAE minus augmented MAE, in IV points. Above-zero values favor adding neighbors. The three panels share one vertical scale.}\label{fig:gain}
 \end{figure}
-
-\term{Ridge and GAM} Both ridge fits selected $\lambda=10$ (Figure~\ref{fig:curves}a). A one-standard-deviation larger interpolation correction (0.0201 IV points) shifted the augmented ridge forecast by only \(\ridgeCorrection\) points. The neighboring-strike slope had a coefficient of \(\ridgeSlope\) points per standard deviation. Shrinkage therefore left little room for the neighbors to change a prediction. The augmented GAM made a larger adjustment. At the development 5th and 95th percentiles of the correction, its centered contributions were \(\gamLow\) and \(\gamHigh\) points (Figure~\ref{fig:curves}b). That fitted relationship did not carry over to lower test error.
-
-\begin{figure}[h!]\centering
-\includegraphics[width=\linewidth]{assets/fitted-curves.pdf}
-\caption{Ridge validation error across the five penalties (left) and the augmented GAM's centered contribution from the interpolation correction (right). Gray shading is an approximate pointwise 95\% interval from the fitted GAM covariance.}\label{fig:curves}
-\end{figure}
-
-\term{Random forest} Permuting time to expiry among out-of-bag development observations produced the largest increase in the own-only forest's squared error (\forestExpiry{} squared IV points). In the augmented forest, bracket width ranked first (\forestWidth), while the interpolation correction contributed only \forestCorrection{} by this measure (Figure~\ref{fig:forest}). A model can use a variable heavily on development dates and still gain little on future dates. Correlated predictors can also share importance.
 
 \clearpage
+\subsection{How each model uses the predictors}
+\term{Ridge regression} Both fits selected $\lambda=10$ (Figure~\ref{fig:ridge}). Increasing the correction by one standard deviation (0.0201 IV points) raised the augmented forecast by only \(\ridgeCorrection\) points. The slope coefficient was \(\ridgeSlope\) points per standard deviation.
+
 \begin{figure}[h!]\centering
-\includegraphics[width=.95\linewidth]{assets/forest-importance.pdf}
-\caption{Permutation importance for the two forests. A larger increase in out-of-bag mean squared error indicates greater reliance on that variable. The last three variables enter only the augmented fit.}\label{fig:forest}
+\includegraphics[width=.70\linewidth]{assets/ridge_validation.png}
+\caption{Ridge validation MAE across five penalties and 65 validation dates. Rings mark the selected penalty.}\label{fig:ridge}
+\end{figure}
+
+\term{Generalized additive model} At the development 5th and 95th percentiles of current IV, the fitted effects were $+0.235$ and $-0.043$ points (Figure~\ref{fig:gam}). At those percentiles of the neighbor correction, the effects were \(\gamLow\) and \(\gamHigh\). The augmented GAM had the highest test error in Table~\ref{tab:scores}.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=.98\linewidth]{assets/gam_partial_effects.png}
+\caption{Seven centered GAM effects over the development 2nd--98th percentiles. Shading gives approximate pointwise 95\% intervals. Axis ranges vary by panel.}\label{fig:gam}
+\end{figure}
+
+\clearpage
+\term{Random forest} Permuting time to expiry among out-of-bag development observations produced the largest increase in the own-only forest's squared error (\forestExpiry{} squared IV points). In the augmented forest, bracket width ranked first (\forestWidth), while the interpolation correction contributed only \forestCorrection{} by this measure (Figure~\ref{fig:forest}). A model can rely on an input on development dates and gain little on future dates. Correlated predictors can also share importance.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=.98\linewidth]{assets/forest_importance.png}
+\caption{Permutation importance for the two forests. The horizontal axis measures the increase in out-of-bag mean squared error after shuffling each predictor. Only the augmented forest uses bracket width, neighbor slope, and interpolation correction.}\label{fig:forest}
 \end{figure}
 
 \section{Discussion}
@@ -190,6 +204,14 @@ Rule & Next local gap & Next whole-contract IV\\
 \end{table}
 
 Spread-specific retention reduced gap MAE by 0.001858 points (16.23\%) relative to carrying the gap forward. Its paired 95\% interval was $[0.001528,0.002231]$, and it improved on all 42 dates. Most of this reduction was available simply by closing the gap. For the whole contract, the gain versus persistence was $-0.000419$ points, with interval $[-0.000906,0.000035]$. More generally, a forecast constrained to lie between $v_t$ and $N_t$ can improve absolute error over $v_t$ by at most $|N_t-v_t|$ per observation, by the triangle inequality. On the full test cohort that ceiling averaged 0.00969 points, about 2.08\% of persistence MAE.
+
+\clearpage
+\term{Does the spread explain the gap result?} Figure~\ref{fig:spread} compares spread-specific retention with carrying the gap forward. For the local gap, the mean gain was positive in all three spread bands. For whole-contract IV, all three intervals included zero. The largest local-gap gains occurred among wide-spread quotes, which also differ in maturity, strike spacing, and quote quality.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=.98\linewidth]{assets/spread_shrinkage_gain.png}
+\caption{Exploratory MAE reduction from spread-specific shrinkage relative to persistence. Bars are paired 95\% five-session block-bootstrap intervals. Each panel has its own horizontal scale. The narrow band contained observations on 41 evaluation dates.}\label{fig:spread}
+\end{figure}
 
 \term{Spread and the main model comparison} We also applied the development spread cutoffs to all 84,362 primary test pairs. Adding neighbors changed the GAM forecast by 0.0190 IV points on average in the narrow band and by 0.0496 in the wide band. Larger revisions did not translate into a systematic advantage in wide spreads. For all three fitted methods, the paired interval for wide-minus-narrow gain included zero on the 41 dates represented in both bands.
 
