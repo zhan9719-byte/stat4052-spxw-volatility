@@ -179,17 +179,17 @@ The evaluation spans a single six-month sample of one index, with only 42 held-o
 
 \term{Data and reproduction} The repository README gives the dependency versions and run commands. The scripts in \texttt{tools/upstream/} obtain the vendor's sample and reconstruct the checked input locally. To inspect the results without refitting, open \texttt{results/test\_ranking.csv} and \texttt{results/neighbor\_contrasts.csv}.
 
-\term{AI use} We used OpenAI ChatGPT \cite{chatgpt} to refine the forecast question, data choice, chronological split, and follow-up analysis. We used OpenAI Codex \cite{codex} to help write and execute the R analysis, check numerical outputs, prepare figures, and draft and revise the report.
+\term{AI use} We used OpenAI ChatGPT \cite{chatgpt} to refine the forecast question, data choice, chronological split, and follow-up analysis. We used OpenAI Codex \cite{codex} to help write the R analysis code, which we ran ourselves. We also used Codex to check the numerical outputs repeatedly and to help improve the report.
 
 \clearpage
-\section{Exploratory checks on the same test period}\label{app:followup}
-\term{A local gap and a common move} After examining the primary rankings, we asked whether neighboring strikes help forecast the central contract's position relative to the local line. We held the same two neighboring contracts and their original interpolation weights fixed at both closes. This left 167,665 development triplets and 79,706 November--December triplets. With $g_t=v_t-N_t$,
+\section{Supplementary analyses}\label{app:followup}
+These analyses were designed after we examined the primary test ranking, and they reuse the same 42 evaluation dates. They are exploratory and did not inform any modeling choice in the main body.
+
+\term{Forecasting the local gap} We held each central contract's two neighboring contracts and their interpolation weights fixed at both closes. This left 167,665 development triplets and 79,706 November--December triplets. With $g_t=v_t-N_t$,
 \[
        v_{t+1}-v_t=(N_{t+1}-N_t)+(g_{t+1}-g_t).
 \]
-The first term tracks the movement of the two neighbors and the second tracks the center relative to them. In the evaluation sample the center and the neighboring line each moved about 0.465 IV points in daily mean absolute terms, while the gap changed by only 0.01145 points. Tomorrow's neighboring quotes define the outcome of this check. All predictions still use only today's quotes.
-
-\term{How much of the gap persists?} We forecast $g_{t+1}$ as $\rho g_t$. Setting $\rho=1$ carries the gap forward, while $\rho=0$ closes it. We also chose $\rho\in[0,1]$ to minimize the development mean daily absolute error, once for the full sample and once in each of three spread bands. Adding the predicted gap to today's $N_t$ gives the corresponding whole-contract IV forecast. The pooled estimate retained 16.0\% of today's gap. The narrow, middle, and wide spread bands retained 4.3\%, 8.7\%, and 28.6\%, respectively, with cutoffs of 0.876\% and 1.575\% of the quote midpoint.
+The first term is the movement of the neighboring line and the second is the movement of the center relative to it. We forecast $g_{t+1}$ as $\rho g_t$. Setting $\rho=1$ carries the gap forward and $\rho=0$ closes it. The other two rules choose $\rho\in[0,1]$ on development data, either once or separately in three bid--ask spread bands. Adding the forecast gap to $N_t$ gives a whole-contract IV forecast (Table~\ref{tab:trip}).
 
 \begin{table}[h!]\centering
 \caption{Exploratory MAE in IV points on the same 79,706 triplets and 42 evaluation dates.}\label{tab:trip}
@@ -203,17 +203,7 @@ Rule & Next local gap & Next whole-contract IV\\
 \end{tabular*}
 \end{table}
 
-Spread-specific retention reduced gap MAE by 0.001858 points (16.23\%) relative to carrying the gap forward. Its paired 95\% interval was $[0.001528,0.002231]$, and it improved on all 42 dates. Most of this reduction was available simply by closing the gap. For the whole contract, the gain versus persistence was $-0.000419$ points, with interval $[-0.000906,0.000035]$. More generally, a forecast constrained to lie between $v_t$ and $N_t$ can improve absolute error over $v_t$ by at most $|N_t-v_t|$ per observation, by the triangle inequality. On the full test cohort that ceiling averaged 0.00969 points, about 2.08\% of persistence MAE.
+The size of the gap limits what it can contribute. A forecast between $v_t$ and $N_t$ can beat $v_t$ by at most $|N_t-v_t|$ per observation, by the triangle inequality. On the test cohort that ceiling averaged 0.00969 points, about 2.08\% of persistence MAE. Consistent with this bound, neighboring quotes predicted the gap but not the contract's IV. Spread-specific retention reduced gap MAE by 16.2\% relative to carrying the gap forward (paired 95\% interval $[0.001528,0.002231]$ points) and improved on all 42 dates. Most of this gain came from simply closing the gap. For whole-contract IV, its gain over persistence was $-0.000419$ points, with interval $[-0.000906,0.000035]$.
 
-\clearpage
-\term{Does the spread explain the gap result?} Figure~\ref{fig:spread} compares spread-specific retention with carrying the gap forward. For the local gap, the mean gain was positive in all three spread bands. For whole-contract IV, all three intervals included zero. The largest local-gap gains occurred among wide-spread quotes, which also differ in maturity, strike spacing, and quote quality.
-
-\begin{figure}[h!]\centering
-\includegraphics[width=.98\linewidth]{assets/spread_shrinkage_gain.png}
-\caption{Exploratory MAE reduction from spread-specific shrinkage relative to persistence. Bars are paired 95\% five-session block-bootstrap intervals. Each panel has its own horizontal scale. The narrow band contained observations on 41 evaluation dates.}\label{fig:spread}
-\end{figure}
-
-\term{Spread and the main model comparison} We also applied the development spread cutoffs to all 84,362 primary test pairs. Adding neighbors changed the GAM forecast by 0.0190 IV points on average in the narrow band and by 0.0496 in the wide band. Larger revisions did not translate into a systematic advantage in wide spreads. For all three fitted methods, the paired interval for wide-minus-narrow gain included zero on the 41 dates represented in both bands.
-
-\term{Next-day quote eligibility} The primary analysis required a clean quote at both closes. We held today's bracket fixed and searched the original next-day files for positive IV, a vendor IV flag of 0 or 1, a positive bid, and an ask at least as high as the bid. This recovered 10,919 of the 95,281 bracketed test origins beyond the original 84,362. Persistence MAE on the recovered rows was 0.59260. On all 95,281 origins it was 0.48368, versus 0.48438 for interpolation. This sensitivity check rescored the two benchmarks only. These follow-ups reuse dates examined during the primary comparison.
+\term{Next-day quote eligibility} The primary cohort requires a clean quote at both closes. We searched the original next-day files for contracts that had left the cleaned panel, requiring positive IV, a vendor IV flag of 0 or 1, a positive bid, and an ask at least as high as the bid. This recovered 10,919 test origins, for 95,281 in total. On all of them, persistence MAE was 0.48368 and interpolation MAE was 0.48438, so the benchmark ranking was unchanged.
 \end{document}
